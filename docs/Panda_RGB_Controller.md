@@ -206,7 +206,7 @@ When you power on the device for the first time or after a factory reset, a flow
 
 <a id="printer-bind"></a>
 
-### Printer Binding Page
+### Bambu Printer Binding Page
 
 - Feature Introduction
 
@@ -250,6 +250,11 @@ When you power on the device for the first time or after a factory reset, a flow
 
             <img src=img/PandaRGBController/en/bind_ok.webp width="300"/>
 
+### Klipper Printer Binding Page
+
+<img src=img/PandaRGBController/en/klipper_bind.webp width="300"/>
+
+- You can bind the printer by scanning it or directly entering the IP address.
 
 ## Webpage Usage Guide
 
