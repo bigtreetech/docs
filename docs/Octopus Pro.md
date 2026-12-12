@@ -178,7 +178,7 @@ Connecting jumpers between the lower two rows will set the middle pin (MS) to 5V
 
 <font  color="red">***Note that if you use an A4988 or a DRV8825 driver, you must connect RST and SLP.***</font>
 
-For details, please click: https://z1996xm.github.io/BIGTREETECH/Tutorials.html
+For details, please click: <https://global.bttwiki.com/Tutorials.html>
 
 #### **UART MODE**
 

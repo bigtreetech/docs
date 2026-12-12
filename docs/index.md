@@ -7,7 +7,7 @@ title: Welcome
 ## Here’s BIGTREETECH! For Makers, by makers!
 
 !!! tip "NEO Wiki Migration Announcement"
-    The BTT Wiki is gradually migrating to **[neo.bttwiki.com](https://neo.bttwiki.com)**.
+    The BTT Wiki is gradually migrating to **[neo.bttwiki.com](https://neo.bttwiki.com/en/)**.
 
     Documentation for **new products** will be published exclusively on `neo.bttwiki.com`, while documentation for **existing products** will remain on the current Wiki and be migrated gradually over time.
 

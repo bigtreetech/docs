@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [EZ5160 Pro Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/module-docs/ez-series/ez-5160/ez-5160-intro)
+    [EZ5160 Pro Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/accessories-docs/ez-series/ez-5160/ez-5160-intro/)
     
 <img src=/img/EZ5160Pro/EZ5160Pro_Title.webp width="600"/>  
 
@@ -73,7 +73,7 @@ TMC5160是一款大功率步进电机驱动控制芯片，外接MOSFET，其最�
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/TMC5160.html#software-configuration
+<https://global.bttwiki.com/TMC5160.html#software-configuration>
 
 
 

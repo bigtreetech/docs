@@ -6,7 +6,7 @@
     [Bigtreetech WiKi NEO](https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-cb1/)
 
 
-[<img src=img/CB1.webp width="500" />](https://bigtreetech.github.io/docs/CB1.html)
+[<img src=img/CB1.webp width="500" />](https://global.bttwiki.com/CB1.html)
 
 ## **Product Profile**
 

@@ -109,11 +109,11 @@ The Panda RGB Controller enables wireless control of up to two RGB light strips.
 
     <img src=img/PandaRGBController/install_13.webp width="300"/>
 
-    > When using the [Panda Station](https://bttwiki.com/Panda-Station.html), you can connect its control board to the back of the Panda Den. For this, use wire "5" for the red-marked RGB control port and wire "2" for power, as shown in the accompanying image.
+    > When using the [Panda Station](https://global.bttwiki.com/Panda_Station.html), you can connect its control board to the back of the Panda Den. For this, use wire "5" for the red-marked RGB control port and wire "2" for power, as shown in the accompanying image.
 
     <img src=img/PandaRGBController/install_8.webp width="300"/>
 
-    > When using the [Panda Perch PX](https://bttwiki.com/Panda_AMS_Holder.html) with a purchased lighting kit, connect the control board to the back of the Panda Den and use wire "4" to connect the light strip to the Controller.
+    > When using the [Panda Perch PX](https://global.bttwiki.com/Panda-AMS-Holder.html) with a purchased lighting kit, connect the control board to the back of the Panda Den and use wire "4" to connect the light strip to the Controller.
 
     <img src=img/PandaRGBController/install_12.webp width="300"/>
 
@@ -129,7 +129,7 @@ The Panda RGB Controller enables wireless control of up to two RGB light strips.
 
     <img src=img/PandaRGBController/install_2.webp width="600"/>
 
-* Next, clip the Panda Perch PX/H2D RGB Controller shell onto the hexagonal expansion holes of the Perch, and use RGB Controller's wire "3" to connect the [Panda Perch H2D](https://bttwiki.com/Panda_Perch_H2D.html) RGB light strip (ensure the arrows align) to the control board or use wire "4" to connect the [Panda Perch PX](https://bttwiki.com/Panda_AMS_Holder.html) lighting strip to the controller.
+* Next, clip the Panda Perch PX/H2D RGB Controller shell onto the hexagonal expansion holes of the Perch, and use RGB Controller's wire "3" to connect the [Panda Perch H2D](https://bttwiki.com/Panda_Perch_H2D.html) RGB light strip (ensure the arrows align) to the control board or use wire "4" to connect the [Panda Perch PX](https://global.bttwiki.com/Panda-AMS-Holder.html) lighting strip to the controller.
 
     <img src=img/PandaRGBController/install_14.webp width="400"/>
 

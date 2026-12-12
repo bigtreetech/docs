@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [TFT43-DIP Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/module-docs/display/TFT43-DIP/)
+    [TFT43-DIP Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/accessories-docs/display/TFT43-DIP/)
 
 <img src=/img/TFT43-DIP/TFT43_DIP_Title.webp width="600" />
 

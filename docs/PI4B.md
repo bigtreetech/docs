@@ -57,13 +57,13 @@ The installation direction of CM4 to BIGTREETECH PI4B Adapter V1.0 is shown belo
 
 For details, please click: 
 
-https://bigtreetech.github.io/docs/Software%20Configuration.html
+<https://global.bttwiki.com/Software%20Configuration.html>
 
 ## **Software Installation**
 
 For details, please click:
 
-https://bigtreetech.github.io/docs/Software%20Installation.html
+<https://global.bttwiki.com/Software%20Installation.html>
 
 ### **eMMC Version**
 

@@ -143,7 +143,7 @@ BalenaEtcher: https://www.balena.io/etcher/
 
 使用RaspberryPiImager
 
-详情请点击:https://bigtreetech.github.io/docs/Software%20Installation.html#write-os-image
+详情请点击: <https://global.bttwiki.com/zh/Software%20Installation.html#_5>
 
 **Using BalenaEtcher**
 

@@ -109,7 +109,7 @@ e.g.: A4988, DRV8825, LV8729, ST820, etc., connect jumpers(MS0-MS2) according to
 
 <img src=img/SKRat/SKRat_STEP.webp width="600" />
 
-For details, please click: https://bigtreetech.github.io/docs/Tutorials.html
+For details, please click: <https://global.bttwiki.com/Tutorials.html>
 
 #### UART mode of TMC driver
 

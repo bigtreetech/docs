@@ -1,6 +1,6 @@
 # M4P
 
-[<img src=img/M4P/M4P_Title.webp width="600"/>](https://z1996xm.github.io/BIGTREETECH/M4P.html)
+[<img src=img/M4P/M4P_Title.webp width="600"/>](https://neo.bttwiki.com/en/docs/board-docs/manta-series/manta-m4p/)
 
 ## **Product Profile**
 
@@ -108,7 +108,7 @@ BIGTREETECH CB1 is an alternative to Raspberry Pi CM4, which is currently out of
 
 **<font  color="red">Note: If using A4988or DRV8825, RST and SLP must be shorted with jumper caps for normal operation. </font>**
 
-For details, please click: https://bigtreetech.github.io/docs/Tutorials.html
+For details, please click: <https://global.bttwiki.com/Tutorials.html>
 
 
 #### **UART Mode of TMC Driver**
@@ -219,13 +219,13 @@ M4P_E1_E2_LCD
 
 For details, please click: 
 
-https://bigtreetech.github.io/docs/Software%20Configuration.html
+<https://global.bttwiki.com/Software%20Configuration.html>
 
 ## **Software Installation**
 
 For details, please click:
 
-https://bigtreetech.github.io/docs/Software%20Installation.html
+<https://global.bttwiki.com/Software%20Installation.html>
 
 ## **FAQs**
 

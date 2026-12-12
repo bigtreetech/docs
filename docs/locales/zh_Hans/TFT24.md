@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [TFT24 Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/module-docs/display/TFT24/)
+    [TFT24 Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/accessories-docs/display/TFT24/)
 
 <img src=/img/TFT24/TFT24_Title.webp width="600" />
 

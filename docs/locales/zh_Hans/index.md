@@ -7,7 +7,7 @@ title: Welcome
 ## 这是BIGTREETECH! For Makers, by makers!
 
 !!! tip "NEO Wiki 迁移公告"
-    BTT Wiki 正在逐步迁移至 **[neo.bttwiki.com](https://neo.bttwiki.com)**。
+    BTT Wiki 正在逐步迁移至 **[neo.bttwiki.com](https://neo.bttwiki.com/zh/)**。
 
     **新产品**的文档将仅发布在 `neo.bttwiki.com`，而**现有产品**的文档仍将保留在当前 Wiki，并将在后续逐步迁移至新站点。
 

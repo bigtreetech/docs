@@ -86,7 +86,7 @@ SKR 3 主板上电之后，MCU 右上角的 D7(Power)红灯会亮起，表示供
 
 <img src=/img/SKR3/SKR3_Step.webp width="600" />
 
-详情请点击: https://bigtreetech.github.io/docs/Tutorials.html
+详情请点击: <https://global.bttwiki.com/zh/Tutorials.html>
 
 #### TMC 驱动的 UART 模式
 

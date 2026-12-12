@@ -217,7 +217,7 @@ Panda Station 是专为 **Bambu Lab打印机** 用户打造的堆叠收纳产品
 
 ## RGB氛围灯安装指南
 
-> 需搭配[Panda RGB Controller](https://bttwiki.com/Panda_RGB_Controller.html)使用，点击查看RGB的详细安装情况
+> 需搭配[Panda RGB Controller](https://global.bttwiki.com/zh/Panda_RGB_Controller.html)使用，点击查看RGB的详细安装情况
 >
 > 以下步骤需在安装完成底部福马轮后进行
 

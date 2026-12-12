@@ -282,7 +282,7 @@ The WiFi connection is complete. Below are the elements and functions of each pa
 
 - ⑤ Hotspot IP: Default Hotspot IP is "192.168.254.1." If your router's IP range is "192.168.254.xxx," an IP conflict will prevent the device from binding to the printer. Change the Panda_Lux_RGB hotspot IP to a different range.
 
-- ⑥ Confirm Button: Tapping this button will restart the device. After the restart, you can connect to the AP hotspot.([How to connect to the AP hotspot](https://bttwiki.com/Panda-Lux-RGB.html#wifi_connect_ap))
+- ⑥ Confirm Button: Tapping this button will restart the device. After the restart, you can connect to the AP hotspot.([How to connect to the AP hotspot](#ap-connect))
 
 ### Settings Page
 

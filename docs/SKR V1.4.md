@@ -92,7 +92,7 @@ driver：https://www.dropbox.com/s/a0k5idjmf4fn82f/lpc176x_usb_driver.inf?dl=0
 
 <font  color="red">**Note: if you are using A4988 or DRV8825 driver, you must connect RST and SLP with jumper cap.** </font>
 
-For details, please click: https://bigtreetech.github.io/docs/Tutorials.html
+For details, please click: <https://global.bttwiki.com/Tutorials.html>
 
 2、TMC Driver-UART Mode: (eg: TMC2208, TMC2209, TMC2225, etc.) Each axis uses a shorting cap to connect the red frame in the figure. The subdivision and drive current are set by firmware.
 

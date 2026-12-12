@@ -100,7 +100,7 @@ Panda Den 是专为 **Bambu Lab A/P/X打印机** 用户打造的堆叠收纳产�
 
 ## Panda Den RGB灯条安装指南
 
-> RGB灯条需搭配[Panda RGB Controller](https://bttwiki.com/Panda_RGB_Controller.html)使用，点击查看该产品说明
+> RGB灯条需搭配[Panda RGB Controller](https://global.bttwiki.com/zh/Panda_RGB_Controller.html)使用，点击查看该产品说明
 
 * 将底座翻转过来，将灯带从底部小缺口处开始粘贴在钣金内侧。
 

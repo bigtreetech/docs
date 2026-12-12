@@ -9,7 +9,7 @@
 
 **Product Link:** https://biqu.equipment/products/biqu-panda-extruder 
 
-**Wiki:** https://bttwiki.com/Panda%20extruder.html
+**Wiki:** <https://neo.bttwiki.com/en/docs/panda-series/extruder/panda-extruder/>
 
 ## **Introduction**
 

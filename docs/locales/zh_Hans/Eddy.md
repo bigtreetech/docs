@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [Eddy Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/module-docs/eddy/eddy-intro)
+    [Eddy Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/accessories-docs/sensor/eddy/)
 
 <img src=/img/Eddy/Eddy_Title.webp width="600" />
 
@@ -268,7 +268,7 @@ c. 根据您的设备特定需求编辑配置文件的相关部分。可能需�
 2. 确保没有加载床面高度图。从控制台发送 <font  color="blue">BED_MESH_CLEAR</font> 以清除高度图。
 3. 使用命令 G0 X150 Y150 F6000 将喷嘴移动到平台中心。此命令基于300x300mm 的打印机设置，但您可能需要根据您的打印床尺寸进行相应调整。
 
-4. 开始手动 Z 轴偏移校准[**(Paper test)**]([Bed leveling - Klipper documentation (klipper3d.org)](https://www.klipper3d.org/Bed_Level.html#the-paper-test))：输入 <font  color="blue">PROBE_EDDY_CURRENT_CALIBRATE CHIP=btt_eddy</font>。您将看到一个调整框，允许您降低喷嘴。降低喷嘴直至其接触到放在打印床上的纸张。确保纸张在适当的压力下可以平滑移动，同时感受到轻微的摩擦力。
+4. 开始手动 Z 轴偏移校准[**(Paper test)**](https://www.klipper3d.org/Bed_Level.html#the-paper-test)：输入 <font  color="blue">PROBE_EDDY_CURRENT_CALIBRATE CHIP=btt_eddy</font>。您将看到一个调整框，允许您降低喷嘴。降低喷嘴直至其接触到放在打印床上的纸张。确保纸张在适当的压力下可以平滑移动，同时感受到轻微的摩擦力。
 
 5. 完成后使用 <font  color="blue">SAVE_CONFIG</font> 保存配置。
 
@@ -315,7 +315,7 @@ c. 根据您的设备特定需求编辑配置文件的相关部分。可能需�
 
 **此部分仅适用于将 Eddy 用于 Homing 的用户。**
 
-由于 Eddy 经过校准，可以准确识别 z=0 的位置，因此通常不需要使用 Z 轴偏移。然而，如果您希望使用 Z 轴偏移，请使用[包含 Z 轴偏移功能的示例配置文件]([Eddy/sample-bigtreetech-eddy-zoffbeta.cfg at master · bigtreetech/Eddy · GitHub](https://github.com/bigtreetech/Eddy/blob/master/sample-bigtreetech-eddy-zoffbeta.cfg))。
+由于 Eddy 经过校准，可以准确识别 z=0 的位置，因此通常不需要使用 Z 轴偏移。然而，如果您希望使用 Z 轴偏移，请使用[包含 Z 轴偏移功能的示例配置文件](https://github.com/bigtreetech/Eddy/blob/master/sample-bigtreetech-eddy-zoffbeta.cfg)。
 
 要确定正确的 Z 轴偏移，请按照以下步骤操作：
 
@@ -377,7 +377,7 @@ Eddy 允许您在每次打印前进行非常快速的床面网格扫描，以确
 **6.我的 z-offset 似乎无法保存并会重置？**
 
 - 对于常见调平传感器，这可能看起来像一个 bug。然而，如果您正确校准了 Eddy 并使用了特殊的归零宏，那么 z-offset 是没有必要的。解释起来有些复杂，但本质上，当使用 Eddy 时，z-offset 参数不会调整喷嘴的打印高度，只会调整归零或探测触发的高度。
-- 我们强烈建议通过 Eddy 进行校准以获得准确的喷嘴高度，但您也可以使用 [Z-offset beta 示例配置文件]([Eddy/sample-bigtreetech-eddy-zoffbeta.cfg at master · bigtreetech/Eddy · GitHub](https://github.com/bigtreetech/Eddy/blob/master/sample-bigtreetech-eddy-zoffbeta.cfg)) 来模拟标准的 z-offset。只需取消注释与 beta z-offset 功能相关的宏，您就可以使用标准的 Mainsail 按钮来调整喷嘴高度，并将其保存为 z-offset。
+- 我们强烈建议通过 Eddy 进行校准以获得准确的喷嘴高度，但您也可以使用 [Z-offset beta 示例配置文件](https://github.com/bigtreetech/Eddy/blob/master/sample-bigtreetech-eddy-zoffbeta.cfg) 来模拟标准的 z-offset。只需取消注释与 beta z-offset 功能相关的宏，您就可以使用标准的 Mainsail 按钮来调整喷嘴高度，并将其保存为 z-offset。
 
 **7.我的 Eddy 宏与 KNOMI 宏冲突**
 

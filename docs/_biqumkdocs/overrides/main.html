@@ -1,4 +1,25 @@
-{% extends "base.html" %} {% block announce %}
+{% extends "base.html" %}
+{% set neo_target = config.extra.neo_redirects.get(page.file.src_uri) if page %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% if neo_target %}
+    <link rel="canonical" href="{{ neo_target }}">
+    <noscript><meta http-equiv="refresh" content="0; url={{ neo_target }}"></noscript>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  {# Material re-runs content scripts during instant navigation. #}
+  {% if neo_target %}
+    <script>
+      window.location.replace({{ neo_target | tojson }} + window.location.search + window.location.hash);
+    </script>
+  {% endif %}
+  {{ super() }}
+{% endblock %}
+
+{% block announce %}
 <div
     style="
         background-color: #0f268b;
@@ -14,7 +35,7 @@
     The Bigtreetech Wiki is gradually migrating to
     <strong
         ><a
-            href="https://neo.bttwiki.com"
+            href="https://neo.bttwiki.com/{{ config.theme.language }}/"
             style="color: #ffffff; text-decoration: underline"
             >neo.bttwiki.com</a
         ></strong

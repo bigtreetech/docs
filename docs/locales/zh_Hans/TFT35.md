@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [TFT35 Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/module-docs/display/TFT35/)
+    [TFT35 Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/accessories-docs/display/TFT35/)
 
 <img src=/img/TFT35_V3.0/TFT35_V3.0_Title.webp width="600" />
 

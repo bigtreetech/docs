@@ -1,6 +1,6 @@
 # CB1
 
-[<img src=/img/CB1.webp width="600" />](https://bigtreetech.github.io/docs/CB1.html)
+[<img src=/img/CB1.webp width="600" />](https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-cb1/)
 
 ## **产品简介**
 

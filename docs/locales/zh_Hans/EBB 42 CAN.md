@@ -157,7 +157,7 @@ BIGTREETECH EBB42 CAN V1.0/V1.1是必趣创新科技（深圳）有限公司3D�
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/zh/EBB%20Series.html
+<https://global.bttwiki.com/zh/EBB%20Series.html>
 
 
 

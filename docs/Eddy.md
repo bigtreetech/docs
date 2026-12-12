@@ -283,7 +283,7 @@ Now that the drive current has been calibrated, the Eddy will be able to obtain 
 1. Home X and Y axes with command G28 X Y
 2. Make sure you don’t have a bed heightmap loaded. Send BED_MESH_CLEAR from the console to clear the heightmap.
 3. Move Nozzle to Centre of the bed with G0 X150 Y150 F6000. The given command assumes a 300x300 printer but you will need to adjust it for your bed size. 
-4. Start the Manual Z Offset Calibration [**(Paper test)**]([Bed leveling - Klipper documentation (klipper3d.org)](https://www.klipper3d.org/Bed_Level.html#the-paper-test)) by typing <font  color="blue">**PROBE_EDDY_CURRENT_CALIBRATE CHIP=btt_eddy.**</font> You will see an adjustment box that will allow you to lower the nozzle. Lower the nozzle until it sandwiches a piece of paper between it and the bed but be careful not to dig into the bed. The paper should still be able to move with some force applied.
+4. Start the Manual Z Offset Calibration [**(Paper test)**](https://www.klipper3d.org/Bed_Level.html#the-paper-test) by typing <font  color="blue">**PROBE_EDDY_CURRENT_CALIBRATE CHIP=btt_eddy.**</font> You will see an adjustment box that will allow you to lower the nozzle. Lower the nozzle until it sandwiches a piece of paper between it and the bed but be careful not to dig into the bed. The paper should still be able to move with some force applied.
 5. Once completed use <font  color="blue">**SAVE_CONFIG**</font>.
 
 <img src=img/Eddy/Eddy_System8.webp width="600" />

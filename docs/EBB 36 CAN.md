@@ -148,7 +148,7 @@ Version without 31865: No need to plug a jumper cap when using a 100K NTC thermi
 
 For details, please click: 
 
-https://bigtreetech.github.io/docs/EBB%20Series.html
+<https://global.bttwiki.com/EBB%20Series.html>
 
 ## Product Purchase Link
 

@@ -153,7 +153,7 @@ BalenaEtcher: https://www.balena.io/etcher/
 
 **Using Raspberry Pi Imager**
 
-For details, please click:https://bigtreetech.github.io/docs/Software%20Installation.html#write-os-image
+For details, please click: <https://global.bttwiki.com/Software%20Installation.html#write-os-image>
 
 **Using BalenaEtcher**
 

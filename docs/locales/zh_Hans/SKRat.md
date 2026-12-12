@@ -99,7 +99,7 @@ BIGTREETECH SKRat 主板上电之后，板子中间 Power 红灯会亮起，表�
 
 <img src=/img/SKRat/SKRat_STEP.webp width="600" />
 
-详情请点击: https://bigtreetech.github.io/docs/Tutorials.html
+详情请点击: <https://global.bttwiki.com/zh/Tutorials.html>
 
 #### TMC 驱动的 UART 模式选择
 

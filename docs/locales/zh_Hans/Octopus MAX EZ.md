@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [Octopus MAX EZ Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/board-docs/octopus-series/max-ez)
+    [Octopus MAX EZ Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/board-docs/octopus-series/max-ez/)
 
 <img src=/img/Octopus_MAX_EZ/Octopus_MAX_EZ_Title.webp width="600"/>
 

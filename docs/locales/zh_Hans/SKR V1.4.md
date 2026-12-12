@@ -90,7 +90,7 @@ SKR主板通过USB接口与计算机通信。计算机需要先安装驱动程�
 
 <font  color="red">**注意：如果使用A4988或DRV8825驱动程序，则必须使用跳线帽连接RST和SLP。** </font>
 
-详情请点击: https://bigtreetech.github.io/docs/Tutorials.html
+详情请点击: <https://global.bttwiki.com/zh/Tutorials.html>
 
 2、TMC驱动器UART模式：（例如：TMC2208、TMC2209、TMC2225等）每个轴使用短路帽连接图中的红色框架。细分和驱动电流由固件设置。
 

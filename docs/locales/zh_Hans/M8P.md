@@ -3,9 +3,9 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [M8P Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/board-docs/manta-series/manta-m8p-v1/)
+    [M8P Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/board-docs/manta-series/manta-m8p-v1/)
 
-[<img src=/img/M8P/M8P_Title.webp width="600" />](https://bigtreetech.github.io/docs/M8P.html)
+[<img src=/img/M8P/M8P_Title.webp width="600" />](https://neo.bttwiki.com/zh/docs/board-docs/manta-series/manta-m8p-v1/)
 
 ## **产品简介**
 
@@ -113,7 +113,7 @@ M8P主板通电后，MCU左侧的D32红灯亮起，表示电源正常。电路�
 
 <font  color="red">**注意：如果使用A4988或DRV8825，RST和SLP必须用跨接线帽短路才能正常工作。**</font>
 
-详情请点击： https://z1996xm.github.io/BIGTREETECH/Tutorials.html
+详情请点击： <https://global.bttwiki.com/zh/Tutorials.html>
 
 
 例如，TMC2208、TMC2209、TMC2225…每个都使用一个跳线帽连接图中红框的位置，细分和驱动器电流由固件设置。
@@ -235,13 +235,13 @@ spi_bus: spi1
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/zh/Software%20Configuration.html
+<https://global.bttwiki.com/zh/Software%20Configuration.html>
 
 ## **软件安装**
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/zh/Software%20Installation.html
+<https://global.bttwiki.com/zh/Software%20Installation.html>
 
 ## **常问问题**
 

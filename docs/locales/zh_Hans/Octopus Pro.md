@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [Octopus Pro Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/board-docs/octopus-series/octopus-pro/)
+    [Octopus Pro Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/board-docs/octopus-series/octopus-pro/)
 
 <img src=/img/Octopus_Pro/Octopus_Pro_Title.webp width="600"/>
 
@@ -175,7 +175,7 @@ octopus pro提供三种独立的电源输入：主板电源、电机电源和床
 
 <font  color="red">***请注意，如果使用A4988或DRV8825驱动程序，则必须连接RST和SLP。***</font>
 
-详情请点击： https://z1996xm.github.io/BIGTREETECH/Tutorials.html
+详情请点击： <https://global.bttwiki.com/zh/Tutorials.html>
 
 #### **UART模式**
 

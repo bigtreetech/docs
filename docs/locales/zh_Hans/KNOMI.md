@@ -203,7 +203,7 @@ gcode:
 
 2、点击下载 [KNOMI GIF](https://raw.githack.com/bigtreetech/docs/master/docs/download/KNOMI_GIF.zip) . 您必须将GIF更改为与要替换的GIF相同的名称和像素。 你可以点击 [这里 (English)](https://www.gifgit.com/gif/resize)or  [这里 (Chinese)](https://www.gif.cn/) 修改GIF像素，右键单击可查看GIF。
 
-了解更多GIF像素，请点击 https://bigtreetech.github.io/docs/KNOMI.html#picture-pixels
+了解更多GIF像素，请点击 <https://global.bttwiki.com/zh/KNOMI.html#_10>
 
 <img src=/img/KNOMI/KNOMI_Tip.webp width="600" />
 

@@ -3,9 +3,9 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [M5P Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/board-docs/manta-series/manta-m5p)
+    [M5P Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/board-docs/manta-series/manta-m5p/)
 
-[<img src=/img/M5P/M5P_Title.webp width="600" />](https://bigtreetech.github.io/docs/M5P.html)
+[<img src=/img/M5P/M5P_Title.webp width="600" />](https://neo.bttwiki.com/zh/docs/board-docs/manta-series/manta-m5p/)
 
 ## **产品简介**
 
@@ -86,7 +86,7 @@ BIGTREETECH MANTA M5P通电后，MCU左侧的红灯D22将亮起，表示已通�
 
 **<font  color="red">注：对于A4988或DRV8825，RST和SLP必须通过跳线短路。</font>**
 
-详情请点击： https://z1996xm.github.io/BIGTREETECH/Tutorials.html
+详情请点击： <https://global.bttwiki.com/zh/Tutorials.html>
 
 
 #### **TMC驱动器的UART模式**
@@ -193,13 +193,13 @@ M5P 主板设有两个用途不同的 SD 卡槽：SOC-Card 位于正面，MCU-Ca
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/zh/Software%20Configuration.html
+<https://global.bttwiki.com/zh/Software%20Configuration.html>
 
 ## **软件安装**
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/zh/Software%20Installation.html
+<https://global.bttwiki.com/zh/Software%20Installation.html>
 
 ## **常问问题**
 

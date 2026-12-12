@@ -4,7 +4,7 @@
 
 ### **· 下载操作系统映像**
 
-<p>如果使用CM4核心板，您可以直接下载Fluidd或Mainail的映像，也可以<br>从Raspberry Pi Fluidd:<a href=“https://github.com/fluidd-core/FluiddPI/releases">https://github.com/fluidd-core/FluiddPI/releases</a><br>主邮件：<a href=“https://github.com/mainsail-crew/MainsailOS/releases">https://github.com/mainsail-crew/MainsailOS/releases</a><br>Raspberry Pi官方操作系统：<a href=“https://www.raspberrypi.com/software/operating-systems">https://www.raspberrypi.com/software/operating-systems</a></a><br>（CM4需要参考以下系统设置才能启用系统的USB、DSI和其他<br>接口，其操作与标准的Raspberry Pi 3B、4B等略有不同）<br></p>
+<p>如果使用CM4核心板，您可以直接下载Fluidd或Mainail的映像，也可以<br>从Raspberry Pi Fluidd:<a href="https://github.com/fluidd-core/FluiddPI/releases">https://github.com/fluidd-core/FluiddPI/releases</a><br>主邮件：<a href="https://github.com/mainsail-crew/MainsailOS/releases">https://github.com/mainsail-crew/MainsailOS/releases</a><br>Raspberry Pi官方操作系统：<a href="https://www.raspberrypi.com/software/operating-systems">https://www.raspberrypi.com/software/operating-systems</a><br>（CM4需要参考以下系统设置才能启用系统的USB、DSI和其他<br>接口，其操作与标准的Raspberry Pi 3B、4B等略有不同）<br></p>
 
 Raspberry_Pi_OS
 

@@ -1,6 +1,6 @@
 # M8P
 
-[<img src=img/M8P/M8P_Title.webp width="600" />](https://bigtreetech.github.io/docs/M8P.html)
+[<img src=img/M8P/M8P_Title.webp width="600" />](https://global.bttwiki.com/M8P.html)
 
 ## **Product Profile**
 
@@ -110,7 +110,7 @@ For example, A4988, DRV8825, LV8729, ST820...use the jumper cap to short MS0-MS2
 
 <font  color="red">**Note: If using A4988or DRV8825, RST and SLP must be shorted with jumper caps for normal operation.**</font>
 
-For details, please click: https://bigtreetech.github.io/docs/Tutorials.html
+For details, please click: <https://global.bttwiki.com/Tutorials.html>
 
 
 For example, TMC2208, TMC2209, TMC2225... Use a jumper cap for each to connect the position of the red box in the figure, and the subdivision and 	driver current is set by firmware.
@@ -232,13 +232,13 @@ spi_bus: spi1
 
 For details, please click: 
 
-https://bigtreetech.github.io/docs/Software%20Configuration.html
+<https://global.bttwiki.com/Software%20Configuration.html>
 
 ## **Software Installation**
 
 For details, please click:
 
-https://bigtreetech.github.io/docs/Software%20Installation.html
+<https://global.bttwiki.com/Software%20Installation.html>
 
 ## **FAQs**
 

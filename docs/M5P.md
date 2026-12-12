@@ -1,6 +1,6 @@
 # M5P
 
-[<img src=img/M5P/M5P_Title.webp width="600" />](https://bigtreetech.github.io/docs/M5P.html)
+[<img src=img/M5P/M5P_Title.webp width="600" />](https://global.bttwiki.com/M5P.html)
 
 ## **Product Profile**
 
@@ -94,7 +94,7 @@ e.g.: A4988, DRV8825, LV8729, ST820, etc., connect jumpers(MS0-MS2) according to
 
 **<font  color="red">Note: RST and SLP must be shorted by jumpers for A4988 or DRV8825. </font>**
 
-For details, please click: https://bigtreetech.github.io/docs/Tutorials.html
+For details, please click: <https://global.bttwiki.com/Tutorials.html>
 
 
 #### **UART Mode of TMC Driver**
@@ -201,13 +201,13 @@ As shown in the figure below, 24V as an example, normally closed (PNP type), nee
 
 For details, please click: 
 
-https://bigtreetech.github.io/docs/Software%20Configuration.html
+<https://global.bttwiki.com/Software%20Configuration.html>
 
 ## **Software Installation**
 
 For details, please click:
 
-https://bigtreetech.github.io/docs/Software%20Installation.html
+<https://global.bttwiki.com/Software%20Installation.html>
 
 ## **FAQs**
 

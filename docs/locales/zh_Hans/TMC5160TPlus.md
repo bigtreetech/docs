@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [TMC5160T Plus Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/module-docs/tmc-driver/tmc-5160-t-plus/)
+    [TMC5160T Plus Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/accessories-docs/tmc-driver/tmc-5160-t-plus/)
 
 <img src=/img/TMC5160TPlus/TMC5160TPlus_Title.webp width="600"/>
 

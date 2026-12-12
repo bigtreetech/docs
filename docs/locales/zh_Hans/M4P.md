@@ -3,9 +3,9 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [M5P Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/board-docs/manta-series/manta-m4p)
+    [M4P Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/board-docs/manta-series/manta-m4p/)
 
-[<img src=/img/M4P/M4P_Title.webp width="600"/>](https://z1996xm.github.io/BIGTREETECH/M4P.html)
+[<img src=/img/M4P/M4P_Title.webp width="600"/>](https://neo.bttwiki.com/zh/docs/board-docs/manta-series/manta-m4p/)
 
 ## **产品简介**
 
@@ -78,7 +78,7 @@
 
 **<font  color="red">注意：如果使用A4988或DRV8825，RST和SLP必须用跨接线帽短路才能正常工作。 </font>**
 
-详情请点击： https://z1996xm.github.io/BIGTREETECH/Tutorials.html
+详情请点击： <https://global.bttwiki.com/zh/Tutorials.html>
 
 
 #### **TMC驱动器的UART模式**
@@ -189,13 +189,13 @@ M4P_E1_E2_LCD
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/zh/Software%20Configuration.html
+<https://global.bttwiki.com/zh/Software%20Configuration.html>
 
 ## **软件安装**
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/zh/Software%20Installation.html
+<https://global.bttwiki.com/zh/Software%20Installation.html>
 
 ## **常问问题**
 

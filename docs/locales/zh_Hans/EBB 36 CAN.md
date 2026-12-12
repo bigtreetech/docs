@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [EBB 36 Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/board-docs/ebb-series/ebb-36/)
+    [EBB 36 Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/board-docs/ebb-series/ebb-36/)
 
 <figure class="half">
   <img src=/img/EBB36CAN/072/EBB_072_Title.webp width="550"/>  
@@ -164,7 +164,7 @@ Version:V1.0
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/zh/EBB%20Series.html
+<https://global.bttwiki.com/zh/EBB%20Series.html>
 
 
 

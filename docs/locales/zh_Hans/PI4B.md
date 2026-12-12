@@ -55,13 +55,13 @@ CM4到BIGTREETECH PI4B适配器V1.0的安装方向如下：
 
 详情请点击： 
 
-https://bigtreetech.github.io/docs/Software%20Configuration.html
+<https://global.bttwiki.com/zh/Software%20Configuration.html>
 
 ## **软件安装**
 
 详情请点击：
 
-https://bigtreetech.github.io/docs/Software%20Installation.html
+<https://global.bttwiki.com/zh/Software%20Installation.html>
 
 ### **eMMC版本**
 

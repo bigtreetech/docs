@@ -172,7 +172,7 @@ BIGTREETECH Octopus V1.0 是必趣创新科技（深圳）有限公司3D打印�
 
 <font  color="red">***请注意，如果使用A4988或DRV8825驱动程序，则必须连接RST和SLP。***</font>
 
-详情请点击：https://bigtreetech.github.io/docs/Tutorials.html
+详情请点击：<https://global.bttwiki.com/zh/Tutorials.html>
 
 #### **UART模式**
 

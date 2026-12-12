@@ -82,7 +82,7 @@ Panda RGB Controller是一款用于无线控制RGB灯带的产品，搭配外接
 
     <img src=/img/PandaRGBController/install_7.webp width="600"/>
 
-    > 当有[Panda Den](https://bttwiki.com/Panda_Den.html)时可将控制板安装于Panda Den背部，如下图
+    > 当有[Panda Den](https://global.bttwiki.com/zh/Panda_Den.html)时可将控制板安装于Panda Den背部，如下图
 
     <img src=/img/PandaRGBController/install_8.webp width="600"/>
 
@@ -110,11 +110,11 @@ Panda RGB Controller是一款用于无线控制RGB灯带的产品，搭配外接
 
     <img src=/img/PandaRGBController/install_13.webp width="300"/>
 
-    > 当有[Panda Station](https://bttwiki.com/Panda-Station.html)时可将控制板安装于Panda Den背部后使用编号为5的控制线与station连接红色标识处RGB控制口，并使用2号线连接，如下图
+    > 当有[Panda Station](https://global.bttwiki.com/zh/Panda_Station.html)时可将控制板安装于Panda Den背部后使用编号为5的控制线与station连接红色标识处RGB控制口，并使用2号线连接，如下图
 
     <img src=/img/PandaRGBController/install_8.webp width="300"/>
 
-    > 当有[Panda Perch PX](https://bttwiki.com/Panda_AMS_Holder.html)并购买了照明套件时可将控制板安装于Panda Den背部后使用编号为4的控制线与将灯条与Controller连接，如下图
+    > 当有[Panda Perch PX](https://global.bttwiki.com/zh/Panda-AMS-Holder.html)并购买了照明套件时可将控制板安装于Panda Den背部后使用编号为4的控制线与将灯条与Controller连接，如下图
 
     <img src=/img/PandaRGBController/install_12.webp width="300"/>
 
@@ -130,7 +130,7 @@ Panda RGB Controller是一款用于无线控制RGB灯带的产品，搭配外接
 
     <img src=/img/PandaRGBController/install_2.webp width="600"/>
 
-* 随后将Panda Perch PX/H2D RGB Controller外壳卡在Perch的六边形拓展孔上，使用盒内3号线将[Panda Perch H2D](https://bttwiki.com/Panda_Perch_H2D.html)RGB灯条（注意方向为箭头对箭头）与控制板连接或使用盒内4号线将[Panda Perch PX](https://bttwiki.com/Panda_AMS_Holder.html)照明灯条与控制器连接
+* 随后将Panda Perch PX/H2D RGB Controller外壳卡在Perch的六边形拓展孔上，使用盒内3号线将[Panda Perch H2D](https://global.bttwiki.com/zh/Panda_Perch_H2D.html)RGB灯条（注意方向为箭头对箭头）与控制板连接或使用盒内4号线将[Panda Perch PX](https://global.bttwiki.com/zh/Panda-AMS-Holder.html)照明灯条与控制器连接
 
     <img src=/img/PandaRGBController/install_14.webp width="400"/>
 
@@ -138,7 +138,7 @@ Panda RGB Controller是一款用于无线控制RGB灯带的产品，搭配外接
 
     <img src=/img/PandaRGBController/install_16.webp width="400"/>
 
-* > 当有[Panda Station](https://bttwiki.com/Panda-Station.html)时，按下图接线
+* > 当有[Panda Station](https://global.bttwiki.com/zh/Panda_Station.html)时，按下图接线
 
     <img src=/img/PandaRGBController/install_17.webp width="400"/>
 

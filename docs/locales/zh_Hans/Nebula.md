@@ -3,7 +3,7 @@
 !!! info "Bigtreetech WiKi NEO"
     此界面已迁移到 Bigtreetech WiKi NEO
 
-    [Nebula Bigtreetech WiKi NEO](https://neo.bttwiki.com/docs/category/nebula)
+    [Nebula Bigtreetech WiKi NEO](https://neo.bttwiki.com/zh/docs/accessories-docs/extruder/nebula/)
 
 <img src=/img/Nebula/nebula_title.webp width="600" />
 

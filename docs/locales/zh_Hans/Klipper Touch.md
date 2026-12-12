@@ -596,8 +596,8 @@
 * 搜索(https://github.com/bigtreetech/K-Touch)，点击下载文件。
 <br><img src=/img/K_Touch/flash_down.webp width="660"/>
 
-* 通过Type-C USB电缆将K-Touch连接到计算机，请检查计算机的设备管理器中是否有新的COM端口。如果无法识别COM端口，请安装[CH340]驱动程序(https://www.wch-ic.com/download/CH341SER_EXE.html)
-* * 将[flash_Download_tool_3.9.3_0-K-Touch.zip]（./flash_Download_tool-3.9.3_0-K-Touch.zip）下载到您的计算机并解压缩。
+* 通过Type-C USB电缆将K-Touch连接到计算机，请检查计算机的设备管理器中是否有新的COM端口。如果无法识别COM端口，请安装[CH340驱动程序](https://www.wch-ic.com/download/CH341SER_EXE.html)
+* 将[flash_Download_tool_3.9.3_0-K-Touch.zip](https://raw.githubusercontent.com/bigtreetech/K-Touch/master/flash_download_tool_3.9.3_0-K-Touch.zip)下载到您的计算机并解压缩。
 * 双击`flash_download_tool_3.9.3.exe`
 <br><img src=/img/K_Touch/flash_down1.webp width="660"/>
 * 将ChipType设置为 `ESP32-S3`, 然后单击`确定`按钮

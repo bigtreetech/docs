@@ -155,7 +155,7 @@ Personalize your workspace with integrated, customizable RGB lighting. Control d
     <img src=img/PandaPerchH2D/RGB5.jpg width="600"/>
 
 * **Connect the RGB Controller**
-[Click to view.](https://bttwiki.com/en/Panda_RGB_Controller.html)
+[Click to view.](https://global.bttwiki.com/Panda_RGB_Controller.html)
 
 ## **Important Notice** 
 
