@@ -75,6 +75,8 @@ while IFS="," read dirname langsite langdesc langsearch; do
   Printers=$(sed -n '63p' ${locale_dir}/Navigation.md)  
   tools=$(sed -n '65p' ${locale_dir}/Navigation.md)
   Cooling_solution=$(sed -n '67p' ${locale_dir}/Navigation.md) 
+  Filament_management=$(sed -n '69p' ${locale_dir}/Navigation.md)
+  Filament_drying=$(sed -n '71p' ${locale_dir}/Navigation.md)
   
   # Copy markdown files to new_docs_dir
   echo "Copying $dirname to $langsite"
@@ -115,6 +117,8 @@ while IFS="," read dirname langsite langdesc langsearch; do
 
   echo "replace site language"
   sed -i "s%^  language: en$%  language: ${langsite}%" "${new_mkdocs_file}"
+  # Keep NEO navigation links and migrated pages in the selected language.
+  sed -i "s%https://neo\.bttwiki\.com/en/docs/%https://neo.bttwiki.com/${langsite}/docs/%g" "${new_mkdocs_file}"
 
   echo "replace toc"
   sed -i "s%BIGTREETECH documentation$%${title}%" "${new_mkdocs_file}"
@@ -151,6 +155,8 @@ while IFS="," read dirname langsite langdesc langsearch; do
   sed -i "s%Printers:$%${Printers}:%" "${new_mkdocs_file}"   
   sed -i "s%tools:$%${tools}:%" "${new_mkdocs_file}"    
   sed -i "s%Cooling solution:$%${Cooling_solution}:%" "${new_mkdocs_file}"
+  sed -i "s%Filament Management:%${Filament_management}:%" "${new_mkdocs_file}"
+  sed -i "s%Filament Drying:%${Filament_drying}:%" "${new_mkdocs_file}"
 
   # Build site
   echo "building site for ${langsite}"
