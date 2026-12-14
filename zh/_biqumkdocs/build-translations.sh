@@ -33,7 +33,7 @@ done < <(egrep -v '^ *(#|$)' ${TRANS_FILE})
 # Build main English website
 echo "building site for en"
 find docs -type f -iname "*.mp4" -delete
-mkdocs build -f ${MKDOCS_MAIN}
+mkdocs build -f "${MKDOCS_MAIN}" || exit 1
 
 # Build each additional language website
 while IFS="," read dirname langsite langdesc langsearch; do
@@ -136,7 +136,7 @@ while IFS="," read dirname langsite langdesc langsearch; do
   sed -i "s%Motor Drives:$%${Motor_Drives}:%" "${new_mkdocs_file}"
   sed -i "s%TMC Series:$%${TMC_Series}:%" "${new_mkdocs_file}"  
   sed -i "s%EZ Series:$%${EZ_Series}:%" "${new_mkdocs_file}"   
-  sed -i "s%Modules:$%${Module}:%" "${new_mkdocs_file}"   
+  sed -i "s%Sensors Modules:$%${Sensor_modules}:%" "${new_mkdocs_file}"
   sed -i "s%Software Tutorials:$%${Software_Tutorials}:%" "${new_mkdocs_file}"
   sed -i "s%BIQU:$%${BIQU}:%" "${new_mkdocs_file}"
   sed -i "s%Panda series:$%${Panda_series}:%" "${new_mkdocs_file}"
@@ -162,7 +162,7 @@ while IFS="," read dirname langsite langdesc langsearch; do
   echo "building site for ${langsite}"
   mkdir -p "${PWD}/site/${langsite}/"
   ln -sf "${PWD}/site/${langsite}/" "${WORK_DIR}lang/${langsite}/site"
-  mkdocs build -f "${new_mkdocs_file}"
+  mkdocs build -f "${new_mkdocs_file}" || exit 1
 done < <(egrep -v '^ *(#|$)' ${TRANS_FILE})
 
 # mkdir site/en

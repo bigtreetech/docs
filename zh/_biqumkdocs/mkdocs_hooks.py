@@ -1,20 +1,144 @@
-# Tool to customize conversion of markdown files during mkdocs site generation
-import re
 import logging
+import os
+import re
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlsplit
 
-# This script translates some github specific markdown formatting to
-# improve rendering with mkdocs.  The goal is for pages to render
-# similarly on both github and the web site.  It has three main tasks:
-# 1. Convert links outside of the docs directory (any reference
-#    starting with "../") to an absolute link to the raw file on
-#    github.
-# 2. Convert a trailing backslash on a text line to a "<br>".
-# 3. Remove leading spaces from top-level lists so that those lists
-#    are rendered correctly.
+import yaml
+from mkdocs.exceptions import PluginError
+from mkdocs.structure.files import File, InclusionLevel
 
 logger = logging.getLogger('mkdocs.mkdocs_hooks.transform')
 
+
+SECTION_INDEXES = {"bigtreetech/index.md": "BIGTREETECH", "biqu/index.md": "BIQU"}
+
+
+def _product_nav(items, links, aliases):
+    """Only change local products that have migrated in this language."""
+    for item in items:
+        key, value = next(iter(item.items())) if isinstance(item, dict) else (None, item)
+        if isinstance(value, list):
+            children = list(_product_nav(value, links, aliases))
+            if children:
+                yield {key: children}
+        elif value in links:
+            yield links[value]
+        elif value not in aliases:
+            yield item
+
+
+class _SectionIds(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = set()
+
+    def handle_starttag(self, tag, attrs):
+        self.ids.update(value for key, value in attrs if key == "id")
+
+
+def _check_targets(lang, target, anchors):
+    """Optionally check the actual pages and section IDs against a local NEO build."""
+    build = os.environ.get("NEO_BUILD_DIR")
+    base = f"https://neo.bttwiki.com/{lang}/docs/"
+    for ref in ["", *anchors.values()]:
+        url = urljoin(target, ref)
+        if not url.startswith(base) or "\\" in url:
+            raise PluginError(f"Expected a {lang} NEO documentation URL: {url}")
+        if not build:
+            continue
+        parts = urlsplit(url)
+        page = Path(build) / unquote(parts.path.lstrip("/")) / "index.html"
+        if not page.is_file():
+            raise PluginError(f"Missing NEO page: {url}")
+        if parts.fragment:
+            parser = _SectionIds()
+            parser.feed(page.read_text(encoding="utf-8"))
+            parser.close()
+            if unquote(parts.fragment) not in parser.ids:
+                raise PluginError(f"Missing NEO section: {url}")
+
+
+def _add_redirect(files, config, source, lang, title, target, anchors, hidden):
+    existing = files.get_file_from_path(source)
+    if existing is not None:
+        # The English build sees both source languages. Translated builds can
+        # have stale copies under work/ after a migration.
+        if config.theme["language"] == "en":
+            raise PluginError(f"NEO redirect would overwrite an existing page: {source}")
+        files.remove(existing)
+
+    metadata = {"neo_target": target, "neo_anchors": anchors}
+    if hidden:
+        metadata["search"] = {"exclude": True}
+    link = ("在 BIGTREETECH Wiki NEO 中查看文档" if lang == "zh"
+            else "View this guide on BIGTREETECH Wiki NEO")
+    content = (
+        f"---\n{yaml.safe_dump(metadata)}---\n\n"
+        f"# {title}\n\n[{link}]({target})\n"
+    )
+    files.append(File.generated(
+        config, source, content=content, inclusion=InclusionLevel.NOT_IN_NAV
+    ))
+
+
+def generate_pages(files, config):
+    language = config.theme["language"]
+    for source, title in SECTION_INDEXES.items():
+        content = f"---\ntitle: {title}\ntemplate: section.html\nsearch:\n  exclude: true\n---\n"
+        files.append(File.generated(config, source, content=content))
+
+    # The English build also published Chinese sources under this old prefix.
+    variants = [(language, "")]
+    if language == "en":
+        variants.append(("zh", "locales/zh_Hans/"))
+
+    links = {}
+    aliases = set()
+    targets = set()
+    for source, product in config.extra["neo_redirects"].items():
+        title = product["title"] + " ↗"
+        old_names = product.get("aliases", [])
+        for lang, prefix in variants:
+            if lang not in product.get("languages", ("en", "zh")):
+                continue
+            target = f"https://neo.bttwiki.com/{lang}/docs/{product['path']}"
+            anchors = product.get("anchors", {}).get(lang, {})
+            if target in targets:
+                raise PluginError(f"Duplicate NEO target, use aliases instead: {target}")
+            targets.add(target)
+            _check_targets(lang, target, anchors)
+            if not prefix:
+                links[source] = {title: target}
+                aliases.update(old_names)
+            for name in [source, *old_names]:
+                _add_redirect(
+                    files, config, prefix + name, lang, title, target, anchors,
+                    hidden=bool(prefix) or name != source
+                )
+
+    config.nav = list(_product_nav(config.nav, links, aliases))
+    return files
+
+
+def skip_section_indexes(nav, config, files):
+    """Keep the previous/next sequence of product pages unchanged."""
+    for source in SECTION_INDEXES:
+        page = files.get_file_from_path(source).page
+        if page.previous_page:
+            page.previous_page.next_page = page.next_page
+        if page.next_page:
+            page.next_page.previous_page = page.previous_page
+        page.previous_page = page.next_page = None
+    return nav
+
+
 def transform(markdown: str, page, config, files):
+    """Adapt GitHub links, line breaks and list indentation for MkDocs."""
+    if page.file.src_uri.startswith("locales/"):
+        page.meta.setdefault("search", {})["exclude"] = True
+
     in_code_block = 0
     in_list = False
     lines = markdown.splitlines()

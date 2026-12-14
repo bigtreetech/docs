@@ -1,0 +1,28 @@
+{% extends "main.html" %}
+
+{% macro products(items) %}
+  <ul{% if items | length > 6 %} class="product-list"{% endif %}>
+    {% for item in items if item != page %}
+      <li>
+        {% if item.children %}
+          <strong>{{ item.title | e }}</strong>
+          {{ products(item.children) }}
+        {% else %}
+          <a href="{{ item.url | url }}">{{ item.title | striptags | e }}</a>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endmacro %}
+
+{% block content %}
+  <h1>{{ page.parent.title | e }}</h1>
+  {% for item in page.parent.children if item != page %}
+    {% if item.children %}
+      <h2>{{ item.title | e }}</h2>
+      {{ products(item.children) }}
+    {% else %}
+      <p><a href="{{ item.url | url }}">{{ item.title | striptags | e }}</a></p>
+    {% endif %}
+  {% endfor %}
+{% endblock %}
