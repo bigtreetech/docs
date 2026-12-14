@@ -52,6 +52,8 @@ plugins:
     lang: en
   mkdocs-simple-hooks:
     hooks:
+      on_files: "docs._biqumkdocs.mkdocs_hooks:generate_pages"
+      on_nav: "docs._biqumkdocs.mkdocs_hooks:skip_section_indexes"
       on_page_markdown: "docs._biqumkdocs.mkdocs_hooks:transform"
   exclude:
     glob: "README.md"
@@ -132,12 +134,28 @@ extra_javascript:
 
 # Site usage statistics
 extra:
-  # Only redirect pages whose entire content has moved. Keep other notices readable.
+  # Keep the main filename in nav. Remove source files only for migrated languages.
+  # Set NEO_BUILD_DIR to a local NEO build/ to check destinations and mapped IDs.
+  # Optional fields per product:
+  #   languages: [zh]              # defaults to both en and zh
+  #   aliases: [Former_Name.md]    # additional historical URLs, hidden from search
+  #   anchors:                     # relative to the new product page
+  #     zh:
+  #       _3: '#安装指南'
+  #       _4: 'firmware/#固件下载'
   neo_redirects:
-    PAD5_V2.md: &pad5_v2 https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-pad5-v2/
-    Panda_Bamboo_Feeder.md: &bamboo_feeder https://neo.bttwiki.com/en/docs/panda-series/module/panda-bamboo-feeder/
-    Panda_Vent.md: &panda_vent https://neo.bttwiki.com/en/docs/panda-series/module/panda-vent/
-    BMCU-370.md: &bmcu370 https://neo.bttwiki.com/en/docs/panda-series/module/panda-bmcu370/
+    PAD5_V2.md:
+      title: PAD5 V2
+      path: board-docs/iot-series/iot-pad5-v2/
+    Panda_Bamboo_Feeder.md:
+      title: Panda Bamboo Feeder
+      path: panda-series/module/panda-bamboo-feeder/
+    Panda_Vent.md:
+      title: Panda Vent
+      path: panda-series/module/panda-vent/
+    BMCU-370.md:
+      title: BMCU-370
+      path: panda-series/module/panda-bmcu370/
   # https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-analytics/#site-search-tracking
   generator: false
   analytics:
@@ -161,6 +179,7 @@ extra:
 # Navigation hierarchy (this should mimic the layout of Overview.md)
 nav:
   - BIGTREETECH:
+    - bigtreetech/index.md
     - BIGTREETECH_ViViD.md
     - Motherboards:
       - SKR Series:
@@ -250,6 +269,7 @@ nav:
       - libinput_calibration.md
       - pi_custom_logo.md
   - BIQU:
+    - biqu/index.md
     - Panda series:
       - Panda_Alarm.md
       - panda-aura.md
@@ -316,7 +336,7 @@ nav:
       - 5050_LED_Light_Strip.md
       - MindDuck.md
       - BMCU-370.md
-    - Extruders: 
+    - Extruders:
       - Extruders.md 
       - H2 V2S.md 
       - H2 V2S Revo.md 
@@ -324,11 +344,11 @@ nav:
       - H2 V2S Lite Revo.md 
       - H2 V2X.md 
       - Nebula.md 
-    - Hotends: 
+    - Hotends:
       - Hotends.md 
     - Sensor modules:
       - Hermit Crab 2 Series.md
-    - Printers: 
+    - Printers:
       - Printers.md 
     - tools:
       - belter.md
@@ -345,7 +365,6 @@ nav:
       - CB1: https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-cb1/
       - CB2: https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-cb2/
       - K HUB: https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-khub-v1/
-      - BIGTREETECH Pad5 V2: *pad5_v2
     - Panda series:
       - Panda Claw A1/A1 Mini: https://neo.bttwiki.com/en/docs/panda-series/extruder/panda-claw-a1mini/
       - Panda Claw P1/X1: https://neo.bttwiki.com/en/docs/panda-series/extruder/panda-claw-px/
@@ -356,10 +375,7 @@ nav:
       - Panda Hotend Wizard: https://neo.bttwiki.com/en/docs/panda-series/module/panda-hotend-wizard/
       - Panda Status P2: https://neo.bttwiki.com/en/docs/panda-series/module/panda-status-p2/
       - Panda Tap: https://neo.bttwiki.com/en/docs/panda-series/module/panda-tap/
-      - Panda Vent: *panda_vent
-      - BMCU-370: *bmcu370
       - Panda Alarm: https://neo.bttwiki.com/en/docs/panda-series/module/panda-alarm/
-      - Panda Bamboo Feeder: *bamboo_feeder
       - Panda Branch: https://neo.bttwiki.com/en/docs/panda-series/module/panda-branch/
       - Panda Breeze: https://neo.bttwiki.com/en/docs/panda-series/module/panda-breeze/
       - Panda Hub: https://neo.bttwiki.com/en/docs/panda-series/module/panda-hub/

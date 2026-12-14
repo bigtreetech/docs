@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% set neo_target = config.extra.neo_redirects.get(page.file.src_uri) if page %}
+{% set neo_target = page.meta.neo_target if page and page.file.generated_by %}
 
 {% block extrahead %}
   {{ super() }}
@@ -13,7 +13,25 @@
   {# Material re-runs content scripts during instant navigation. #}
   {% if neo_target %}
     <script>
-      window.location.replace({{ neo_target | tojson }} + window.location.search + window.location.hash);
+      (() => {
+        const target = {{ neo_target | tojson }};
+        {% if page.meta.neo_anchors %}
+        const anchors = {{ page.meta.neo_anchors | tojson }};
+        let key = window.location.hash.slice(1);
+        try {
+          key = decodeURIComponent(key);
+        } catch {
+          // Preserve malformed historical fragments verbatim.
+        }
+        if (Object.prototype.hasOwnProperty.call(anchors, key)) {
+          const section = new URL(anchors[key], target);
+          section.search = window.location.search;
+          window.location.replace(section.href);
+          return;
+        }
+        {% endif %}
+        window.location.replace(target + window.location.search + window.location.hash);
+      })();
     </script>
   {% endif %}
   {{ super() }}

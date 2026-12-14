@@ -25,3 +25,12 @@ img {
     margin-left: 20px; 
     margin-right: 20px;
 }
+
+.md-typeset .product-list {
+    columns: 14rem 2;
+    column-gap: 1.5rem;
+}
+
+.md-typeset .product-list > li {
+    break-inside: avoid;
+}
