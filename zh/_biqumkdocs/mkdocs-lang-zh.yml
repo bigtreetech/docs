@@ -210,6 +210,42 @@ extra:
           _2: '#产品特点'
           _3: '#安装指南'
           _4: ''
+    Panda A1Mini.md:
+      title: Panda Claw A1/A1 Mini
+      path: panda-series/extruder/panda-claw-a1mini/
+      anchors:
+        en:
+          a1mini: ''
+          product-purchase-link: ''
+        zh:
+          a1mini: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#包装清单'
+          panda-claw: '#panda-claw-安装指南'
+          '1': '#步骤-1-移出原挤出机齿轮组件'
+          2-panda-claw: '#步骤-2-panda-claw-组装指南'
+          _4: ''
+    Panda P1 X1.md:
+      title: Panda Claw P1/X1
+      path: panda-series/extruder/panda-claw-px/
+      anchors:
+        en:
+          p1x1: ''
+          product-purchase-link: ''
+        zh:
+          p1x1: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#包装清单'
+          panda-claw: '#panda-claw-安装指南'
+          '1': '#步骤-1-移出挤出机'
+          '2': '#步骤-2-拆卸挤出机'
+          '3': '#步骤-3-清洁'
+          4-panda-claw: '#步骤-4-润滑panda-claw'
+          '5': '#步骤-5-安装挤出机'
+          '6': '#步骤-6-设备校准'
+          _4: ''
     Panda Extruder.md:
       title: Panda Extruder
       path: panda-series/extruder/panda-extruder/
@@ -228,6 +264,22 @@ extra:
           3panda-extruder: '#步骤3组装panda-extruder'
           4panda-extruder: '#步骤4将panda-extruder-安装到工具头上'
           _5: ''
+    Panda Hub.md:
+      title: Panda Hub
+      path: panda-series/module/panda-hub/
+      anchors:
+        en:
+          panda-hub: ''
+        zh:
+          panda-hub: ''
+          _1: '#产品简介'
+          _2: '#产品特点'
+          _3: '#产品参数'
+          _4: '#产品尺寸'
+          _5: '#接口介绍'
+          _6: '#端口说明'
+          _7: '#注意事项'
+          _8: '#安装指南'
     Panda Jet.md:
       title: Panda Jet
       path: panda-series/module/panda-jet/
@@ -269,6 +321,52 @@ extra:
           panda-lux-a1a1mini: ''
         zh:
           panda-lux-a1a1mini: ''
+    Panda Revo P1 Hotend.md:
+      title: Panda Revo P1 Hotend
+      path: panda-series/hotend/panda-revo/panda-revo-p1/
+      anchors:
+        en:
+          panda-revo-p1-hotend: ''
+          product-purchase-link: ''
+        zh:
+          panda-revo-p1-hotend: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#规格'
+          _4: '#安装指南'
+          p1: '#p1的安装视频教程'
+          _5: '#完整的热端组件'
+          _6: '#安全警示'
+          _7: '#所需的工具和零件'
+          _8: '#准备工作'
+          _9: '#拆卸'
+          _10: '#装配'
+          _11: '#如何验证'
+          _12: '#切片器设置'
+          _13: ''
+    Panda Revo X1 Hotend.md:
+      title: Panda Revo X1 Hotend
+      path: panda-series/hotend/panda-revo/panda-revo-x1/
+      anchors:
+        en:
+          panda-revo-x1-hotend: ''
+          product-purchase-link: ''
+        zh:
+          panda-revo-x1-hotend: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#规格'
+          _4: '#安装指南'
+          x1: '#x1的安装视频教程'
+          _5: '#完整的热端组件'
+          _6: '#安全警示'
+          _7: '#所需的工具和零件'
+          _8: '#准备工作'
+          _9: '#拆卸'
+          _10: '#装配'
+          _11: '#如何验证'
+          _12: '#切片器设置'
+          _13: ''
     PandaSense.md:
       title: Panda Sense
       path: panda-series/panda-touch/panda-touch-extra/panda-sense/
@@ -439,10 +537,8 @@ nav:
           - P1:
             - Panda Flow P1.md
         - Panda Revo:
-          - X1:
-            - Panda Revo X1 Hotend.md
-          - P1:
-            - Panda Revo P1 Hotend.md
+          - Panda Revo X1 Hotend.md
+          - Panda Revo P1 Hotend.md
       - Panda Fur.md
       - Panda Hub.md
       - Panda_Hub_Plus.md
@@ -504,16 +600,12 @@ nav:
       - CB2: https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-cb2/
       - K HUB: https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-khub-v1/
     - Panda 系列:
-      - Panda Claw A1/A1 Mini: https://neo.bttwiki.com/zh/docs/panda-series/extruder/panda-claw-a1mini/
-      - Panda Claw P1/X1: https://neo.bttwiki.com/zh/docs/panda-series/extruder/panda-claw-px/
-      - Panda Revo: https://neo.bttwiki.com/zh/docs/category/panda-revo/
       - Panda Den Air: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-den-air/
       - Panda Den H2: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-den-h2/
       - Panda Hotend Wizard: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-hotend-wizard/
       - Panda Status P2: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-status-p2/
       - Panda Tap: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-tap/
       - Panda Branch: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-branch/
-      - Panda Hub: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-hub/
       - Panda Lux: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-lux/
       - Panda Treat: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-treat/
       - Panda Touch: https://neo.bttwiki.com/zh/docs/panda-series/panda-touch/
