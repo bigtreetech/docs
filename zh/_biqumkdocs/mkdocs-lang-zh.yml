@@ -150,6 +150,27 @@ extra:
     Panda_Bamboo_Feeder.md:
       title: Panda Bamboo Feeder
       path: panda-series/module/panda-bamboo-feeder/
+    Panda Breeze.md:
+      title: Panda Breeze
+      path: panda-series/module/panda-breeze/
+      anchors:
+        en:
+          panda-breeze: ''
+          product-purchase-link: ''
+        zh:
+          panda-breeze: ''
+          _1: '#产品简介'
+          _2: '#产品特点'
+          _3: '#安装指南'
+          _4: ''
+    Panda-Lux-A1-A1mini.md:
+      title: Panda Lux A1 / A1 mini
+      path: panda-series/module/panda-lux-a1-a1-mini/
+      anchors:
+        en:
+          panda-lux-a1a1mini: ''
+        zh:
+          panda-lux-a1a1mini: ''
     Panda_Vent.md:
       title: Panda Vent
       path: panda-series/module/panda-vent/
@@ -380,7 +401,6 @@ nav:
       - Panda Tap: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-tap/
       - Panda Alarm: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-alarm/
       - Panda Branch: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-branch/
-      - Panda Breeze: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-breeze/
       - Panda Hub: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-hub/
       - Panda Jet: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-jet/
       - Panda Jetpack: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-jetpack/
