@@ -147,6 +147,53 @@ extra:
     PAD5_V2.md:
       title: PAD5 V2
       path: board-docs/iot-series/iot-pad5-v2/
+    Panda_Alarm.md:
+      title: Panda Alarm
+      path: panda-series/module/panda-alarm/
+      anchors:
+        en:
+          panda-alarm: ''
+          important-notice: '#specifications'
+          wi-fi-ip-interface: '#wi-fi--ip-interface'
+          technical-support: '#specifications'
+          first-time-use-guide: '#first-connection'
+          firmware_history: '#firmware-history'
+        zh:
+          panda-alarm: ''
+          _1: '#基本参数'
+          _2: '#产品简介'
+          _3: '#产品特点'
+          _4: '#基本参数'
+          _5: '#产品外观尺寸'
+          _6: '#安装指南'
+          p1: '#安装到p1系列打印机'
+          _7: '#安装步骤'
+          _8: '#首次使用指南'
+          web-ui: '#访问web-ui配置界面'
+          panda-alarm-wi-fi: '#将-panda-alarm-连接到打印机所在的wi-fi下'
+          _9: '#绑定打印机'
+          _10: '#自动扫描'
+          _11: '#手动输入'
+          _12: '#灯效和声效'
+          _13: '#设备状态'
+          _14: '#系统级状态'
+          _15: '#打印机状态'
+          _16: '#控制面板'
+          _17: '#其他用户界面说明'
+          wi-fi-ip: '#wi-fi--ip-界面'
+          ap: '#ap-界面'
+          _18: '#设置'
+          _19: '#恢复出厂设置'
+          web-ui_1: '#通过web-ui-恢复出厂设置'
+          _20: '#通过按键恢复出厂设置'
+          _21: '#固件'
+          _22: '#功能请求'
+          _23: '#如何更新固件'
+          flash_download_tool-type-c: '#flash_download_tool-type-c-线刷'
+          _24: '#固件历史记录'
+          _25: '#基本参数'
+          first-time-use-guide: '#首次使用指南'
+          firmware_history: '#固件历史记录'
     Panda_Bamboo_Feeder.md:
       title: Panda Bamboo Feeder
       path: panda-series/module/panda-bamboo-feeder/
@@ -163,6 +210,57 @@ extra:
           _2: '#产品特点'
           _3: '#安装指南'
           _4: ''
+    Panda Extruder.md:
+      title: Panda Extruder
+      path: panda-series/extruder/panda-extruder/
+      anchors:
+        en:
+          panda-extruder: ''
+          product-purchase-link: ''
+        zh:
+          panda-extruder: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#包装清单'
+          _4: '#安装指南'
+          '1': '#步骤1拆下工具头上的原装挤出机'
+          '2': '#步骤2拆卸原装挤出机'
+          3panda-extruder: '#步骤3组装panda-extruder'
+          4panda-extruder: '#步骤4将panda-extruder-安装到工具头上'
+          _5: ''
+    Panda Jet.md:
+      title: Panda Jet
+      path: panda-series/module/panda-jet/
+      anchors:
+        en:
+          panda-jet: ''
+          product-link: ''
+          product-purchase-link: ''
+          navigation: ''
+        zh:
+          panda-jet: ''
+          _1: '#产品购买链接'
+          _2: '#产品简介'
+          _3: '#功能亮点'
+          _4: '#规格'
+          _5: '#包装清单'
+          _6: '#安装说明'
+          _7: '#产品购买链接'
+          _8: '#导航'
+    Panda Jetpack.md:
+      title: Panda Jetpack
+      path: panda-series/module/panda-jetpack/
+      anchors:
+        en:
+          panda-jetpack: ''
+          product-purchase-link: ''
+        zh:
+          panda-jetpack: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#包装清单'
+          _4: '#安装指南'
+          _5: ''
     Panda-Lux-A1-A1mini.md:
       title: Panda Lux A1 / A1 mini
       path: panda-series/module/panda-lux-a1-a1-mini/
@@ -171,6 +269,22 @@ extra:
           panda-lux-a1a1mini: ''
         zh:
           panda-lux-a1a1mini: ''
+    PandaSense.md:
+      title: Panda Sense
+      path: panda-series/panda-touch/panda-touch-extra/panda-sense/
+      anchors:
+        en:
+          panda-sense: ''
+          dimensions: '#product-dimensions'
+          interfaces: '#interface'
+          indicator-light: '#indicator-light-explanation'
+        zh:
+          panda-sense: ''
+          _1: '#规格参数'
+          _2: '#产品尺寸'
+          _3: '#接口'
+          _4: '#指示灯说明'
+          _5: '#安装指南'
     Panda_Vent.md:
       title: Panda Vent
       path: panda-series/module/panda-vent/
@@ -389,18 +503,14 @@ nav:
     - Panda series:
       - Panda Claw A1/A1 Mini: https://neo.bttwiki.com/en/docs/panda-series/extruder/panda-claw-a1mini/
       - Panda Claw P1/X1: https://neo.bttwiki.com/en/docs/panda-series/extruder/panda-claw-px/
-      - Panda Extruder: https://neo.bttwiki.com/en/docs/panda-series/extruder/panda-extruder/
       - Panda Revo: https://neo.bttwiki.com/en/docs/category/panda-revo/
       - Panda Den Air: https://neo.bttwiki.com/en/docs/panda-series/module/panda-den-air/
       - Panda Den H2: https://neo.bttwiki.com/en/docs/panda-series/module/panda-den-h2/
       - Panda Hotend Wizard: https://neo.bttwiki.com/en/docs/panda-series/module/panda-hotend-wizard/
       - Panda Status P2: https://neo.bttwiki.com/en/docs/panda-series/module/panda-status-p2/
       - Panda Tap: https://neo.bttwiki.com/en/docs/panda-series/module/panda-tap/
-      - Panda Alarm: https://neo.bttwiki.com/en/docs/panda-series/module/panda-alarm/
       - Panda Branch: https://neo.bttwiki.com/en/docs/panda-series/module/panda-branch/
       - Panda Hub: https://neo.bttwiki.com/en/docs/panda-series/module/panda-hub/
-      - Panda Jet: https://neo.bttwiki.com/en/docs/panda-series/module/panda-jet/
-      - Panda Jetpack: https://neo.bttwiki.com/en/docs/panda-series/module/panda-jetpack/
       - Panda Lux: https://neo.bttwiki.com/en/docs/panda-series/module/panda-lux/
       - Panda Treat: https://neo.bttwiki.com/en/docs/panda-series/module/panda-treat/
       - Panda Touch: https://neo.bttwiki.com/en/docs/panda-series/panda-touch/
