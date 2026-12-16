@@ -239,6 +239,101 @@ extra:
           _6: '#pinout'
           _7: '#软件安装'
           _8: ''
+    HDMI5.md:
+      title: HDMI5
+      path: accessories-docs/display/HDMI5-display/
+      anchors:
+        en:
+          hdmi5: ''
+          features-highlights: '#features'
+          basic-parameters: '#specifications'
+          connecting-to-the-display-output-device: '#connecting-the-display'
+          audio-out: '#audio-output'
+          screen-brightness-adjustment: '#screen-brightness'
+          display-direction-adjustment: '#display-orientation'
+          indicator-light: '#status-leds'
+          working-with-raspberry-pi: '#hdmi-display-output'
+          product-purchase-link: ''
+        zh:
+          hdmi5: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#产品规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#硬件配置'
+          _7: '#连接到显示输出设备'
+          _8: '#音频输出'
+          _9: '#屏幕亮度调整'
+          _10: '#显示方向调整'
+          _11: '#指示灯'
+          _12: '#软件配置'
+          _13: '#hdmi显示输出-树莓派'
+          hdmi: '#hdmi显示输出-树莓派'
+          hdmi_1: '#hdmi音频输出-树莓派'
+          _14: ''
+    HDMI7 V1.0.md:
+      title: HDMI7 V1.0
+      path: accessories-docs/display/HDMI7-v1-display/
+      anchors:
+        en:
+          hdmi7-v10: ''
+          features-highlights: '#features'
+          connecting-to-the-display-output-device: '#connecting-the-display'
+          audio-out: '#audio-output'
+          screen-brightness-adjustment: '#screen-brightness'
+          display-direction-adjustment: '#display-orientation'
+          indicator-light: '#status-leds'
+          working-with-raspberry-pi: '#hdmi-display-output'
+          product-purchase-link: ''
+        zh:
+          hdmi7-v10: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#产品规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#硬件配置'
+          _7: '#连接到显示输出设备'
+          _8: '#音频输出'
+          _9: '#屏幕亮度调整'
+          _10: '#显示方向调整'
+          _11: '#指示灯'
+          _12: '#软件配置'
+          _13: '#hdmi显示输出-树莓派'
+          hdmi: '#hdmi显示输出-树莓派'
+          hdmi_1: '#hdmi音频输出-树莓派'
+          _14: ''
+    HDMI7 V1.2.md:
+      title: HDMI7 V1.2
+      path: accessories-docs/display/HDMI7-v1_2-display/
+      anchors:
+        en:
+          hdmi7-v12: ''
+          features-highlights: '#features'
+          connecting-to-the-display-output-device: '#connecting-the-display'
+          audio-out: '#audio-output'
+          screen-brightness-adjustment: '#screen-brightness'
+          display-direction-adjustment: '#display-orientation'
+          indicator-light: '#status-leds'
+          working-with-raspberry-pi: '#hdmi-display-output'
+        zh:
+          hdmi7-v12: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#产品规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#硬件配置'
+          _7: '#连接到显示输出设备'
+          _8: '#音频输出'
+          _9: '#屏幕亮度调整'
+          _10: '#显示方向调整'
+          _11: '#指示灯'
+          _12: '#软件配置'
+          _13: '#hdmi显示输出-树莓派'
+          hdmi: '#hdmi显示输出-树莓派'
+          hdmi_1: '#hdmi音频输出-树莓派'
     Panda_Alarm.md:
       title: Panda Alarm
       path: panda-series/module/panda-alarm/
