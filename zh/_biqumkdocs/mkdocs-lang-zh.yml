@@ -147,6 +147,98 @@ extra:
     PAD5_V2.md:
       title: PAD5 V2
       path: board-docs/iot-series/iot-pad5-v2/
+    TFT43-DIP.md:
+      title: TFT43-DIP
+      path: accessories-docs/display/TFT43-DIP/
+      anchors:
+        en:
+          tft43-dip: ''
+          for-example: '#configuration-examples'
+          rotate-90-degrees-display: '#90-degree-rotation'
+          product-purchase-link: ''
+        zh:
+          tft43-dip: ''
+          _1: '#产品简介'
+          _2: '#软件配置'
+          _3: '#软件配置'
+          _4: '#显示功能'
+          _5: '#触摸功能'
+          _6: '#示例配置文件'
+          _7: '#正常显示'
+          '90': '#旋转90度显示'
+          _8: ''
+    TFT35 E3.md:
+      title: TFT35 E3
+      path: accessories-docs/display/TFT35-E3/
+      anchors:
+        en:
+          tft35-e3: ''
+          features-highlights: '#features'
+          product-purchase-link: ''
+        zh:
+          tft35-e3: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#软件配置'
+          _7: '#注意事项'
+          _8: ''
+    TFT35.md:
+      title: TFT35
+      path: accessories-docs/display/TFT35/
+      anchors:
+        en:
+          tft35: ''
+          features-highlights: '#features'
+          product-purchase-link: ''
+        zh:
+          tft35: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#产品规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#软件配置'
+          _7: '#注意事项'
+          _8: ''
+    TFT24.md:
+      title: TFT24
+      path: accessories-docs/display/TFT24/
+      anchors:
+        en:
+          tft24: ''
+          features-highlights: '#features'
+          product-purchase-link: ''
+        zh:
+          tft24: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#产品规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#软件配置'
+          _7: '#注意事项'
+          _8: ''
+    TFT35 SPI.md:
+      title: TFT35 SPI
+      path: accessories-docs/display/TFT35-SPI/
+      anchors:
+        en:
+          tft35-spi: ''
+          features-highlights: '#features'
+          product-purchase-link: ''
+        zh:
+          tft35-spi: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#pinout'
+          _7: '#软件安装'
+          _8: ''
     Panda_Alarm.md:
       title: Panda Alarm
       path: panda-series/module/panda-alarm/
