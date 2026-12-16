@@ -197,6 +197,23 @@ extra:
     Panda_Bamboo_Feeder.md:
       title: Panda Bamboo Feeder
       path: panda-series/module/panda-bamboo-feeder/
+    PandaBranch.md:
+      title: Panda Branch
+      path: panda-series/module/panda-branch/
+      aliases: [Panda Branch.md]
+      anchors:
+        en:
+          panda-branch: ''
+        zh:
+          panda-branch: ''
+          _1: '#产品简介'
+          _2: '#产品特点'
+          _3: '#产品参数'
+          _4: '#尺寸图'
+          _5: '#外设接口'
+          _6: '#接口示意图'
+          pin: '#pin图'
+          _7: '#连接示意图'
     Panda Breeze.md:
       title: Panda Breeze
       path: panda-series/module/panda-breeze/
@@ -313,6 +330,27 @@ extra:
           _3: '#包装清单'
           _4: '#安装指南'
           _5: ''
+    Panda Lux.md:
+      title: Panda Lux P1 / X1
+      path: panda-series/module/panda-lux/
+      anchors:
+        en:
+          panda-lux: ''
+          product-link: ''
+          product-purchase-link: ''
+          navigation: ''
+        zh:
+          panda-lux: ''
+          _1: ''
+          _2: '#产品简介'
+          _3: '#功能亮点'
+          _4: '#规格'
+          _5: '#尺寸'
+          _6: '#包装清单'
+          _7: '#安装说明'
+          _8: '#安装教程'
+          _9: ''
+          _10: ''
     Panda-Lux-A1-A1mini.md:
       title: Panda Lux A1 / A1 mini
       path: panda-series/module/panda-lux-a1-a1-mini/
@@ -321,6 +359,49 @@ extra:
           panda-lux-a1a1mini: ''
         zh:
           panda-lux-a1a1mini: ''
+    Panda-Lux-RGB-PX.md:
+      title: Panda Lux RGB PX
+      path: panda-series/module/panda-lux-rgb-px/
+      anchors:
+        en:
+          panda-lux-rgb-px: ''
+          initial-connection: '#first-connection'
+          wifi-connection-guide: '#ap-connect'
+          printer-binding-page: '#printer-bind'
+        zh:
+          panda-lux-rgb-px: ''
+          _1: '#修订历史'
+          _2: '#产品简介'
+          _3: '#产品特点'
+          _4: '#产品参数'
+          _5: '#适配机型'
+          _6: '#配件说明'
+          usb: '#usb-产品兼容性'
+          _7: '#安装指南'
+          p1: '#在p1系列打印机上安装'
+          x1: '#在x1系列打印机上安装'
+          _8: '#first-connection'
+          wifi: '#ap-connect'
+          _9: '#printer-bind'
+          _10: '#用户界面说明'
+          wifi_1: '#wifi界面'
+          ap: '#ap界面'
+          _11: '#设置界面'
+          _12: '#控制面板界面'
+          _13: '#固件历史记录'
+          _14: '#功能请求'
+    Panda_PTFree.md:
+      title: Panda PTFree
+      path: panda-series/module/panda-ptfree/
+      anchors:
+        en:
+          panda-ptfree: ''
+        zh:
+          panda-ptfree: ''
+          _1: '#修订历史'
+          _2: '#产品简介'
+          _3: '#产品参数'
+          _4: '#使用指南'
     Panda Revo P1 Hotend.md:
       title: Panda Revo P1 Hotend
       path: panda-series/hotend/panda-revo/panda-revo-p1/
@@ -383,6 +464,29 @@ extra:
           _3: '#接口'
           _4: '#指示灯说明'
           _5: '#安装指南'
+    Panda-Turbo-Kit.md:
+      title: Panda Turbo Kit
+      path: panda-series/module/panda-turbo-kit/
+      anchors:
+        en:
+          panda-turbo-kit: ''
+        zh:
+          panda-turbo-kit: ''
+          _1: '#产品简介'
+          _2: '#产品特点'
+          _3: '#电机规格'
+          _4: '#驱动规格'
+          _5: '#尺寸图'
+          _6: '#安装指南'
+          '1': '#1准备工作'
+          2p1: '#2p1-系列安装步骤'
+          3x1c: '#3x1c安装步骤'
+          _7: '#功能说明'
+          _8: '#内外循环模式'
+          _9: '#内循环模式'
+          _10: '#外循环模式'
+          _11: '#购买链接'
+          _12: '#网站导航'
     Panda_Vent.md:
       title: Panda Vent
       path: panda-series/module/panda-vent/
@@ -462,7 +566,6 @@ nav:
       - KNOMI2.md
       - Panda Touch.md
       - Klipper Touch.md
-      - Panda Branch.md 
       - Creator_Knomi_Hi.md
       - Creator_PWR.md
     - 显示屏:
@@ -605,8 +708,6 @@ nav:
       - Panda Hotend Wizard: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-hotend-wizard/
       - Panda Status P2: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-status-p2/
       - Panda Tap: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-tap/
-      - Panda Branch: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-branch/
-      - Panda Lux: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-lux/
       - Panda Treat: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-treat/
       - Panda Touch: https://neo.bttwiki.com/zh/docs/panda-series/panda-touch/
     - Pop Series:
