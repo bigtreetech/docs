@@ -470,6 +470,86 @@ extra:
           _3: '#尺寸'
           _4: '#接口示意图'
           _5: '#软件配置'
+    TMC5160TPlus.md:
+      title: TMC5160T Plus
+      path: accessories-docs/tmc-driver/tmc-5160-t-plus/
+      anchors:
+        en:
+          tmc5160t-plus: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          interface-diagram: 'tmc-5160-t-plus-hardware/#dimensions'
+          pinoutfunction: 'tmc-5160-t-plus-hardware/#pinout-and-functions'
+          interface-introduction: 'tmc-5160-t-plus-hardware/#connecting-the-mainboard'
+          installation-and-interface: 'tmc-5160-t-plus-hardware/#connecting-the-mainboard'
+          software-configuration: 'tmc-5160-t-plus-firmware/'
+          marlin-firmware-settings: 'tmc-5160-t-plus-firmware/#marlin-configuration'
+          klipper-firmware-settings: 'tmc-5160-t-plus-firmware/#klipper-spi-configuration'
+          precautions: 'tmc-5160-t-plus-hardware/#before-powering-on'
+        zh:
+          tmc5160t-plus: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#specifications'
+          _4: 'tmc-5160-t-plus-hardware/#尺寸'
+          _5: 'tmc-5160-t-plus-hardware/#接口和功能'
+          _6: 'tmc-5160-t-plus-hardware/#接口介绍'
+          _7: 'tmc-5160-t-plus-hardware/#接口介绍'
+          _8: 'tmc-5160-t-plus-firmware/'
+          marlin: 'tmc-5160-t-plus-firmware/#marlin-配置'
+          klipper: 'tmc-5160-t-plus-firmware/#klipper-配置文件参考'
+          _9: 'tmc-5160-t-plus-hardware/#上电前检查'
+    TMC5160T Pro V1.0.md:
+      title: TMC5160T Pro V1.0
+      path: accessories-docs/tmc-driver/tmc-5160-t-pro/
+      anchors:
+        en:
+          tmc5160t-pro-v10: ''
+          product-profile: '#product-overview'
+          feature-highlights: '#product-overview'
+          peripheral-interface: '#pinout'
+          pin-description: '#pinout'
+          interface-introduction: '#installation-precautions'
+          installation-and-interface: '#installation-precautions'
+          firmware-settings: '#software-configuration'
+          marlin: '#marlin-configuration'
+          klipper-config-example: '#klipper-spi-configuration'
+          change-sensing-resistor: '#sense-resistors'
+          cautions: '#installation-precautions'
+        zh:
+          tmc5160t-pro-v10: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#specifications'
+          _4: '#接口示意图'
+          _5: '#尺寸'
+          _6: '#接口示意图'
+          _7: '#安装注意事项'
+          _8: '#安装注意事项'
+          _9: '#软件配置'
+          marlin: '#marlin-配置'
+          _10: '#安装注意事项'
+    EZ5160 Pro.md:
+      title: EZ5160 Pro
+      path: accessories-docs/ez-series/ez-5160/ez-5160-intro/
+      anchors:
+        en:
+          ez5160-pro: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          specifications: '#specification'
+          dimensions: '../ez-5160-hardware/#dimensions'
+          interface-diagram: '../ez-5160-hardware/#ez-connector-pinout'
+          software-configuration: '../ez-5160-firmware/'
+        zh:
+          ez5160-pro: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#specification'
+          _4: '../ez-5160-hardware/#尺寸'
+          _5: '../ez-5160-hardware/#ez-系列引脚参考'
+          _6: '../ez-5160-firmware/'
+          _7: '#产品购买链接'
     Panda_Alarm.md:
       title: Panda Alarm
       path: panda-series/module/panda-alarm/
