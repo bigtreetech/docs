@@ -529,6 +529,99 @@ extra:
           _9: '#软件配置'
           marlin: '#marlin-配置'
           _10: '#安装注意事项'
+    EZ2130.md:
+      title: EZ2130
+      path: accessories-docs/ez-series/ez-2130/
+      anchors:
+        en:
+          ez2130: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          interface-diagram: '#pinout'
+          product-purchase-link: ''
+        zh:
+          ez2130: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#技术规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#软件配置'
+          _7: ''
+    EZ2208.md:
+      title: EZ2208
+      path: accessories-docs/ez-series/ez-2208/
+      anchors:
+        en:
+          ez2208: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          interface-diagram: '#pinout'
+          product-purchase-link: ''
+        zh:
+          ez2208: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#尺寸'
+          _4: '#接口示意图'
+          _5: '#软件配置'
+          _6: ''
+    EZ2209.md:
+      title: EZ2209
+      path: accessories-docs/ez-series/ez-2209/
+      anchors:
+        en:
+          ez2209: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          basic-parameters: '#specifications'
+          interface-diagram: '#pinout'
+          product-purchase-link: ''
+        zh:
+          ez2209: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#技术规格'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#软件配置'
+          _7: ''
+    EZ2225.md:
+      title: EZ2225
+      path: accessories-docs/ez-series/ez-2225/
+      anchors:
+        en:
+          ez2225: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          interface-diagram: '#pinout'
+          product-purchase-link: ''
+        zh:
+          ez2225: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#尺寸'
+          _4: '#接口示意图'
+          _5: '#软件配置'
+          _6: ''
+    EZ2226.md:
+      title: EZ2226
+      path: accessories-docs/ez-series/ez-2226/
+      anchors:
+        en:
+          ez2226: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          interface-diagram: '#pinout'
+          product-purchase-link: ''
+        zh:
+          ez2226: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#尺寸'
+          _4: '#接口示意图'
+          _5: '#软件配置'
+          _6: ''
     EZ5160 Pro.md:
       title: EZ5160 Pro
       path: accessories-docs/ez-series/ez-5160/ez-5160-intro/
