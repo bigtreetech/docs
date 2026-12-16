@@ -334,6 +334,142 @@ extra:
           _13: '#hdmi显示输出-树莓派'
           hdmi: '#hdmi显示输出-树莓派'
           hdmi_1: '#hdmi音频输出-树莓派'
+    TMC2130.md:
+      title: TMC2130
+      path: accessories-docs/tmc-driver/tmc-2130/
+      anchors:
+        en:
+          tmc2130: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          working-mode: '#hardware-configuration'
+          stepdir-mode: '#standalone-stepdir-mode'
+          spi-working-mode-wiring-instructions: '#spi-mode'
+          potentiometer-adjustment-instructions: '#potentiometer-adjustment'
+          klipper-spi-mode-config: '#klipper-spi-config'
+          marlin-spi-mode-firmware-change-instructions: '#marlin-spi-config'
+          precautions: '#installation-precautions'
+        zh:
+          tmc2130: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#specifications'
+          _4: '#尺寸'
+          _5: '#硬件配置'
+          _6: '#硬件配置'
+          stepdir: '#stepdir-独立模式'
+          spi: '#spi-模式'
+    TMC5160.md:
+      title: TMC5160
+      path: accessories-docs/tmc-driver/tmc-5160/
+      anchors:
+        en:
+          tmc5160: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          interface-diagram: '#pinout'
+          pinoutfunction: '#pinout'
+          driver-current-description: '#drive-current'
+          hardware-installation: '#installation-precautions'
+          klipper-config-example: '#klipper-spi-config'
+          marlin-config: '#marlin-spi-config'
+          precautions: '#installation-precautions'
+        zh:
+          tmc5160: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#specifications'
+          _4: '#接口示意图'
+          _5: '#接口示意图'
+          _6: '#硬件配置'
+          _7: '#驱动电流'
+          hardware-installation: '#安装注意事项'
+          _8: '#软件配置'
+          _9: '#安装注意事项'
+          _10: ''
+    TMC2209.md:
+      title: TMC2209
+      path: accessories-docs/tmc-driver/tmc-2209/
+      anchors:
+        en:
+          tmc2209: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          dimensions: '#dimension'
+          pinoutfunction: '#pinout'
+          hardware-installation: '#installation-precautions'
+          microstep-setting: '#microstep-settings'
+          standalone-mode-vref-setting: '#configuring-current-in-stepdir-mode'
+          trinamic-driver-current-formula: '#configuring-current-in-stepdir-mode'
+          potentiometer-regulation-instructions: '#potentiometer-adjustment'
+          operating-mode: '#hardware-configuration'
+          pin-setting-of-uart-mode: '#uart-mode-pin-configuration'
+          mute-mode-and-anti-shake-mode-selection: '#stealthchop--spreadcycle-selection'
+          for-klipper-config-uart: '#klipper-uart-config'
+          for-marlin-details-please-follow-docs: '#marlin-uart-config'
+          precautions: '#installation-precautions'
+          product-purchase-link: ''
+        zh:
+          tmc2209: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#specifications'
+          _4: '#尺寸'
+          _5: '#接口示意图'
+          _6: '#安装注意事项'
+          _7: '#微步设置'
+          _8: '#stepdir-模式配置电流'
+          _9: '#硬件功能配置'
+          uart: '#uart模式引脚设置'
+          uart_1: '#uart模式接线图'
+          _10: '#stealthchop--spreadcycle-选择'
+          _11: '#软件配置'
+          _12: '#安装注意事项'
+          _13: ''
+    TMC2208.md:
+      title: TMC2208
+      path: accessories-docs/tmc-driver/tmc-2208/
+      anchors:
+        en:
+          tmc2208: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          dimensions: '#dimension'
+          working-mode-and-potentiometer-description: '#hardware-configuration'
+          stepdir-mode: '#standalone-stepdir-mode'
+          precautions: '#installation-precautions'
+          product-purchase-link: ''
+        zh:
+          tmc2208: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#尺寸'
+          _4: '#硬件配置'
+          _5: '#硬件配置'
+          stepdir: '#stepdir-独立模式'
+          uart: '#uart-模式'
+          _6: '#软件配置'
+          _7: '#安装注意事项'
+          _8: ''
+    TMC2240.md:
+      title: TMC2240
+      path: accessories-docs/tmc-driver/tmc-2240/
+      anchors:
+        en:
+          tmc2240: ''
+          product-profile: '#product-overview'
+          features-highlights: '#product-overview'
+          dimensions: '#dimension'
+          interface-diagram: '#pinout'
+          interface-diagram_1: '#pinout'
+          klipper-driver-config-example: '#klipper-spi-config'
+        zh:
+          tmc2240: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#尺寸'
+          _4: '#接口示意图'
+          _5: '#软件配置'
     Panda_Alarm.md:
       title: Panda Alarm
       path: panda-series/module/panda-alarm/
