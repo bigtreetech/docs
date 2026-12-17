@@ -599,6 +599,156 @@ extra:
           bigtreetech-pi-2: '#bigtreetech-pi-2-v101'
           _9: '#树莓派-4b'
           _10: '#供电与接口'
+    H2 V2X.md:
+      title: H2 V2X
+      path: accessories-docs/extruder/h2-v2x/
+      anchors:
+        en:
+          h2-v2x: ''
+          introduction: '#overview'
+          feature-highlights: '#overview'
+          technical-specifications: '#specifications'
+          dimensions: 'h2-v2x-hardware/#dimensions'
+          filament-tension-and-filament-release: 'h2-v2x-hardware/#adjust-the-extruder'
+          maximum-operating-temperature: 'h2-v2x-hardware/#component-temperature-limits'
+          motor-specifications: 'h2-v2x-hardware/#motor-specifications'
+          exploded-view: 'h2-v2x-hardware/#h2-v2x-exploded-view'
+          product-purchase-link: ''
+        zh:
+          h2-v2x: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#参数'
+          _4: 'h2-v2x-hardware/#外观尺寸'
+          _5: 'h2-v2x-hardware/#挤出机调节'
+          _6: 'h2-v2x-hardware/#挤出机元件耐温'
+          _7: 'h2-v2x-hardware/#电机规格'
+          _8: 'h2-v2x-hardware/#h2-v2x-结构图'
+          _9: ''
+    Nebula.md:
+      title: Nebula
+      path: accessories-docs/extruder/nebula/
+      anchors:
+        en:
+          nebula: ''
+          introduction: '#overview'
+          feature-highlights: '#overview'
+          specifications: '#specifications'
+          dimensions: 'nebula-hardware/#dimensions'
+          adjusting-the-drive-gear-clamp-distance: 'nebula-hardware/#adjust-the-drive-gear-gap'
+          programmable-button: 'nebula-hardware/#nebula-pinout'
+          motor-specifications: 'nebula-hardware/#nebula-motor-specifications'
+          expanded: 'nebula-hardware/#exploded-view'
+          klipper-config-example: 'nebula-firmware/#nebula-klipper-configuration'
+        zh:
+          nebula: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#产品参数'
+          _4: 'nebula-hardware/#外观尺寸'
+          _5: 'nebula-hardware/#挤出机调节'
+          -pin: 'nebula-hardware/#nebula-pin'
+          _6: 'nebula-hardware/#nebula-电机规格'
+          _7: 'nebula-hardware/#nebula-结构'
+          _8: ''
+    MMB CAN V1.0.md:
+      title: MMB CAN V1.0
+      path: board-docs/mmb-series/mmb-1/
+      anchors:
+        en:
+          mmb-can-v10: ''
+          product-profile: '#overview'
+          features-highlights: '#features'
+          specifications: '#specifications'
+          firmware-support: 'mmb-1-firmware/'
+          dimensions: 'mmb-1-hardware/#dimensions'
+          peripheral-interface: 'mmb-1-hardware/#pin-description'
+          pin-description: 'mmb-1-hardware/#pin-description'
+          interface-introduction: 'mmb-1-hardware/#interface-introduction'
+          usb-power-supply: 'mmb-1-hardware/#usb-power-supply'
+          servo-wiring: 'mmb-1-hardware/#servo-wiring'
+          rgb-ws2812-wiring: 'mmb-1-hardware/#rgb-ws2812-wiring'
+          sensor-eg-crt5000-infrared-sensor-wiring: 'mmb-1-hardware/#sensor-eg-binkytcrt5000-ir-sensor-wiring'
+          i2c-eg-aht10-temperature-and-humidity-sensor-wiring: 'mmb-1-hardware/#i2c-eg-aht10-temperature-and-humidity-sensor-wiring'
+          endstop-eg-hall-sensor-wiring: 'mmb-1-hardware/#endstop-eg-hall-effect-sensor-wiring'
+          klipper-firmware: 'mmb-1-firmware/'
+          flashing-canboot: 'mmb-1-firmware/#install-katapult-for-the-first-time-optional'
+          compiling-klipper-firmware: 'mmb-1-firmware/#build-klipper-firmware'
+          firmware-update-via-canboot: 'mmb-1-firmware/#update-via-katapult'
+          firmware-update-via-dfu: 'mmb-1-firmware/#flash-directly-via-dfu'
+          can-bus-configuration: 'mmb-1-firmware/#set-up-the-can-bus'
+          configuring-klipper: 'mmb-1-firmware/#configure-klipper'
+        zh:
+          mmb-can-v10: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#产品参数'
+          _4: 'mmb-1-firmware/'
+          _5: 'mmb-1-hardware/#外观尺寸'
+          _6: 'mmb-1-hardware/#引脚说明'
+          _7: 'mmb-1-hardware/#引脚说明'
+          _8: 'mmb-1-hardware/#接口介绍'
+          usb: 'mmb-1-hardware/#usb-供电'
+          servo: 'mmb-1-hardware/#servo-接线'
+          rgb-ws2812: 'mmb-1-hardware/#rgb-ws2812-接线'
+          sensor-crt5000: 'mmb-1-hardware/#sensor如-binkytcrt5000-红外传感器接线'
+          i2c-aht10: 'mmb-1-hardware/#i2c如-aht10-温湿度传感器接线'
+          endstop: 'mmb-1-hardware/#endstop如霍尔传感器接线'
+          klipper: 'mmb-1-firmware/'
+          canboot: 'mmb-1-firmware/#首次安装-katapult可选'
+          klipper_1: 'mmb-1-firmware/#编译-klipper-固件'
+          canboot_1: 'mmb-1-firmware/#通过-katapult-更新'
+          dfu: 'mmb-1-firmware/#通过-dfu-直接写入'
+          can-bus: 'mmb-1-firmware/#配置-can-总线'
+          klipper_2: 'mmb-1-firmware/#配置-klipper'
+    MMB CAN V2.0.md:
+      title: MMB CAN V2.0
+      path: board-docs/mmb-series/mmb-2/
+      anchors:
+        en:
+          mmb-can-v20: ''
+          product-profile: '#overview'
+          features-highlights: '#features'
+          specifications: '#specifications'
+          dimensions: 'mmb-2-hardware/#dimensions'
+          peripheral-interface: 'mmb-2-hardware/#pin-description'
+          pin-description: 'mmb-2-hardware/#pin-description'
+          interface-introduction: 'mmb-2-hardware/#interface-introduction'
+          usb-power-supply: 'mmb-2-hardware/#usb-power-supply'
+          mot-interfaces: 'mmb-2-hardware/#servo-interface'
+          rgb-ws2812-wiring: 'mmb-2-hardware/#neopixel-wiring'
+          sensor-eg-crt5000-infrared-sensor-wiring: 'mmb-2-hardware/#encoder-wiring'
+          i2c-eg-aht10-temperature-and-humidity-sensor-wiring: 'mmb-2-hardware/#i2c-wiring'
+          endstop-eg-hall-sensor-wiring: 'mmb-2-hardware/#endstops-wiring'
+          klipper: 'mmb-2-firmware/'
+          flashing-katapult-formerly-canboot: 'mmb-2-firmware/#install-katapult-for-the-first-time-optional'
+          compiling-klipper-firmware: 'mmb-2-firmware/#build-klipper-firmware'
+          firmware-update-via-katapult: 'mmb-2-firmware/#update-via-katapult'
+          firmware-update-via-dfu: 'mmb-2-firmware/#flash-directly-via-dfu'
+          can-bus-configuration: 'mmb-2-firmware/#set-up-the-can-bus'
+          configuring-klipper: 'mmb-2-firmware/#configure-klipper'
+        zh:
+          mmb-can-v20: ''
+          _1: '#产品简介'
+          _2: '#功能亮点'
+          _3: '#产品参数'
+          _4: 'mmb-2-hardware/#外观尺寸'
+          _5: 'mmb-2-hardware/#引脚说明'
+          pin: 'mmb-2-hardware/#引脚说明'
+          _6: 'mmb-2-hardware/#硬件功能配置'
+          usb: 'mmb-2-hardware/#usb-供电'
+          mot: 'mmb-2-hardware/#舵机接口'
+          rgb-ws2812: 'mmb-2-hardware/#neopixel'
+          sensorcrt5000: 'mmb-2-hardware/#编码器接线'
+          i2caht10: 'mmb-2-hardware/#i2c-接线'
+          endstop: 'mmb-2-hardware/#限位开关'
+          klipper: 'mmb-2-firmware/'
+          katapultcanboot: 'mmb-2-firmware/#首次安装-katapult可选'
+          klipper_1: 'mmb-2-firmware/#编译-klipper-固件'
+          katapult: 'mmb-2-firmware/#通过-katapult-更新'
+          dfu: 'mmb-2-firmware/#通过-dfu-直接写入'
+          can-bus: 'mmb-2-firmware/#配置-can-总线'
+          klipper_2: 'mmb-2-firmware/#配置-klipper'
     Eddy.md:
       title: Eddy
       path: accessories-docs/sensor/eddy/
@@ -1393,8 +1543,6 @@ nav:
     - page_move.md
     - Build Plate: https://neo.bttwiki.com/en/docs/category/build-plate/
     - Board and IOT:
-      - MMB CAN V1.0: https://neo.bttwiki.com/en/docs/board-docs/mmb-series/mmb-1/
-      - MMB CAN V2.0: https://neo.bttwiki.com/en/docs/board-docs/mmb-series/mmb-2/
       - CB1: https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-cb1/
       - CB2: https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-cb2/
       - K HUB: https://neo.bttwiki.com/en/docs/board-docs/iot-series/iot-khub-v1/
