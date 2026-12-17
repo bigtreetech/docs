@@ -402,6 +402,10 @@ Note: Auto Mode requires the Panda Breath to be paired with a printer.
 
 Note: This version does not support Web UI, Home Assistant (HA), or Klipper printer binding. Klipper printer binding will be reintroduced in the next release. Once available, users will be able to update their device firmware through the BIQU Hub App.
 
+### [V1.0.5](https://github.com/bigtreetech/Panda_Breath/tree/master/Firmware/1.0.5)
+
+- Added binding support for P3C based on version 1.0.4 functionality
+
 ### [V1.0.4](https://github.com/bigtreetech/Panda_Breath/tree/master/Firmware/1.0.4)
 
 - Add compatibility with Home Assistant.

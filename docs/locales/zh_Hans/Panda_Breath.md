@@ -387,6 +387,10 @@ BIQU Panda Breath 是一款适用于 Bambu Lab 打印机的腔体加热与空气
 
 ## 固件历史记录
 
+### [V1.0.5](https://github.com/bigtreetech/Panda_Breath/tree/master/Firmware/1.0.5)
+
+- 添加了基于1.0.4版本功能的P3C绑定支持。
+
 ### [V1.0.4](https://github.com/bigtreetech/Panda_Breath/tree/master/Firmware/1.0.4)
 
 - 增加Home Assistant的适配。
