@@ -622,6 +622,48 @@ extra:
           _4: '#接口示意图'
           _5: '#软件配置'
           _6: ''
+    EZ31865.md:
+      title: EZ31865
+      path: accessories-docs/ez-series/ez-31865/
+      anchors:
+        en:
+          ez31865: ''
+          product-profile: '#overview'
+          features-highlights: '#specifications'
+          connection-of-module-installation-method: '#install-the-module'
+          interface-diagram: '#connect-the-sensor'
+          pin_definition: '#connect-the-sensor'
+          dip-switch-configuration: '#set-the-dip-switches'
+          precautions: '#hardware-installation'
+          product-purchase-link: ''
+        zh:
+          ez31865: ''
+          _1: '#产品简介'
+          _2: '#技术规格'
+          _3: '#尺寸'
+          _4: '#安装模块'
+          _5: '#连接传感器'
+          pin: '#连接传感器'
+          dip: '#设置拨码开关'
+          _6: '#软件配置'
+          _7: '#硬件安装'
+          _8: ''
+    EZDriver Connector.md:
+      title: EZDriver Connector
+      path: accessories-docs/ez-series/ez-driver-connector/
+      anchors:
+        en:
+          ezdriver-connector: ''
+          product-profile: '#overview'
+          interface-diagram: '#pinout'
+          pinout: '#bottom-view'
+          product-purchase-link: ''
+        zh:
+          ezdriver-connector: ''
+          _1: '#产品简介'
+          _2: '#接口示意图'
+          _3: '#底面'
+          _4: ''
     EZ5160 Pro.md:
       title: EZ5160 Pro
       path: accessories-docs/ez-series/ez-5160/ez-5160-intro/
