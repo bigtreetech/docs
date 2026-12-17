@@ -529,6 +529,76 @@ extra:
           _9: '#软件配置'
           marlin: '#marlin-配置'
           _10: '#安装注意事项'
+    ADXL345.md:
+      title: ADXL345 V2.0
+      path: accessories-docs/sensor/adxl345/
+      anchors:
+        en:
+          adxl345-v20: ''
+          product-profile: '#overview'
+          features-highlights: '#overview'
+          firmware-support: '#specifications'
+          dimensions: 'adxl345-hardware/#dimensions'
+          peripheral-interface: 'adxl345-hardware/#pinout'
+          pin-description: 'adxl345-hardware/#pinout'
+          interface-introduction: 'adxl345-hardware/#connect-to-the-klipper-host'
+          klipper-firmware: 'adxl345-firmware/'
+          compiling-klipper-firmware: 'adxl345-firmware/#build-klipper-firmware'
+          firmware-update-via-dfu: 'adxl345-firmware/#flash-the-firmware'
+          configuring-klipper: 'adxl345-firmware/#configure-klipper'
+          assembly: 'adxl345-hardware/#mount-the-module'
+        zh:
+          adxl345-v20: ''
+          _1: '#简介'
+          _2: '#简介'
+          _3: '#硬件规格'
+          _4: '#硬件规格'
+          _5: 'adxl345-hardware/#外观尺寸'
+          _6: 'adxl345-hardware/#pinout'
+          pin: 'adxl345-hardware/#pinout'
+          _7: 'adxl345-hardware/#连接-klipper-host'
+          klipper: 'adxl345-firmware/'
+          klipper_1: 'adxl345-firmware/#编译-klipper-固件'
+          dfu: 'adxl345-firmware/#写入固件'
+          klipper_2: 'adxl345-firmware/#配置-klipper'
+          _8: 'adxl345-hardware/#安装模块'
+    SKSM.md:
+      title: SKSM
+      path: accessories-docs/sensor/sksm/
+      anchors:
+        en:
+          sksm: ''
+          product-profile: '#overview'
+          features-highlights: '#overview'
+          dimensions: '#dimensions-and-mounting'
+          powering-up: '#power-on-and-verify'
+          connecting-to-your-printer: '#power-and-connectors'
+          sksm-bigtreetech-pi-v12-wiring: '#bigtreetech-pi-v12'
+          sksm-raspberry-pi-wiring: '#raspberry-pi-4b'
+          sksm-bigtreetech-pi-2-v101-wiring: '#bigtreetech-pi-2-v101'
+          sksm-manta-series-board-wiring: '#manta-m8p-v20'
+          system-configuration: '#wiring-and-system-configuration'
+          usage-for-bigtreetech-pi-v12: '#bigtreetech-pi-v12'
+          usage-for-bigtreetech-pi-2: '#bigtreetech-pi-2-v101'
+          usage-for-raspberry-pi: '#raspberry-pi-4b'
+          precautions: '#power-and-connectors'
+        zh:
+          sksm: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#技术规格'
+          _4: '#尺寸与安装'
+          _5: '#上电与验证'
+          _6: '#供电与接口'
+          sksm-bigtreetech-pi-v12: '#bigtreetech-pi-v12'
+          _7: '#树莓派-4b'
+          sksm-bigtreetech-pi-2-v101: '#bigtreetech-pi-2-v101'
+          sksmmanta: '#manta-m8p-v20'
+          _8: '#接线与系统配置'
+          bigtreetech-pi-v12: '#bigtreetech-pi-v12'
+          bigtreetech-pi-2: '#bigtreetech-pi-2-v101'
+          _9: '#树莓派-4b'
+          _10: '#供电与接口'
     EZ2130.md:
       title: EZ2130
       path: accessories-docs/ez-series/ez-2130/
