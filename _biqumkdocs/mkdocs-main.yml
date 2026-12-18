@@ -134,10 +134,15 @@ extra_javascript:
 
 # Site usage statistics
 extra:
+  # Fallback link text for visitors who stay on a redirect page.
+  neo_redirect_labels:
+    en: View this guide on BIGTREETECH Wiki NEO
+    zh: 在 BIGTREETECH Wiki NEO 中查看文档
+
   # Keep the main filename in nav. Remove source files only for migrated languages.
   # Set NEO_BUILD_DIR to a local NEO build/ to check destinations and mapped IDs.
   # Optional fields per product:
-  #   languages: [zh]              # defaults to both en and zh
+  #   languages: [zh]              # omit to redirect all site languages
   #   aliases: [Former_Name.md]    # additional historical URLs, hidden from search
   #   anchors:                     # relative to the new product page
   #     zh:
