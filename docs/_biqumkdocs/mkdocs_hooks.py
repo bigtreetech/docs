@@ -63,7 +63,7 @@ def _check_targets(lang, target, anchors):
 def _add_redirect(files, config, source, lang, title, target, anchors, hidden):
     existing = files.get_file_from_path(source)
     if existing is not None:
-        # The English build sees both source languages. Translated builds can
+        # The English build sees all source languages. Translated builds can
         # have stale copies under work/ after a migration.
         if config.theme["language"] == "en":
             raise PluginError(f"NEO redirect would overwrite an existing page: {source}")
@@ -72,8 +72,8 @@ def _add_redirect(files, config, source, lang, title, target, anchors, hidden):
     metadata = {"neo_target": target, "neo_anchors": anchors}
     if hidden:
         metadata["search"] = {"exclude": True}
-    link = ("在 BIGTREETECH Wiki NEO 中查看文档" if lang == "zh"
-            else "View this guide on BIGTREETECH Wiki NEO")
+    labels = config.extra["neo_redirect_labels"]
+    link = labels.get(lang, labels["en"])
     content = (
         f"---\n{yaml.safe_dump(metadata)}---\n\n"
         f"# {title}\n\n[{link}]({target})\n"
@@ -101,7 +101,7 @@ def generate_pages(files, config):
         title = product["title"] + " ↗"
         old_names = product.get("aliases", [])
         for lang, prefix in variants:
-            if lang not in product.get("languages", ("en", "zh")):
+            if "languages" in product and lang not in product["languages"]:
                 continue
             target = f"https://neo.bttwiki.com/{lang}/docs/{product['path']}"
             anchors = product.get("anchors", {}).get(lang, {})
