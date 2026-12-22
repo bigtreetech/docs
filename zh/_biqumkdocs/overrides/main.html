@@ -25,7 +25,14 @@
         }
         if (Object.prototype.hasOwnProperty.call(anchors, key)) {
           const section = new URL(anchors[key], target);
-          section.search = window.location.search;
+          if (section.search) {
+            // An explicit hardware choice in a legacy section takes precedence.
+            const params = new URLSearchParams(window.location.search);
+            for (const [name, value] of section.searchParams) params.set(name, value);
+            section.search = params.toString();
+          } else {
+            section.search = window.location.search;
+          }
           window.location.replace(section.href);
           return;
         }
