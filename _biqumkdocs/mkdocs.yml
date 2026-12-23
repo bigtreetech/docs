@@ -4824,7 +4824,7 @@ extra:
           how-to-update-firmware: 'panda-touch-release/#ota'
     BIGTREETECH_ViViD.md:
       title: BIGTREETECH ViViD
-      path: filament-docs/filament-management/vivid/
+      path: filament-docs/multi-color-filament-systems/vivid/
       anchors:
         en:
           bigtreetech-vivid: ''
