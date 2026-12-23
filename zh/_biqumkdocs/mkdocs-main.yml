@@ -3491,6 +3491,174 @@ extra:
           _22: 'creator-pwr-firmware/#固件更新'
           _23: '#资料下载'
           web_control: 'creator-pwr-firmware/#控制电源'
+    Panda-AMS-Guard.md:
+      title: Panda AMS Guard
+      path: panda-series/module/panda-ams-guard/
+      anchors:
+        en:
+          panda-ams-guard: ''
+          introduction: '#overview'
+          key-features: '#overview'
+          technical-specifications: '#specifications'
+          installation-instructions: '#installation'
+        zh:
+          panda-ams-guard: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#技术规格'
+          _4: '#安装指南'
+    Panda_Belt_Kit_XP.md:
+      title: Panda Belt
+      path: panda-series/module/panda-belt/
+      anchors:
+        en:
+          panda-belt: ''
+          revision-log: '#revision-history'
+          introduction: '#overview'
+          key-features: '#overview'
+          specifications: '#overview'
+          panda-belt-assembly-guide: '#replace-the-timing-belt'
+          video-tutorial: '#replace-the-timing-belt'
+          replace-the-xy-timing-belt: '#replace-the-timing-belt'
+          replace-the-z-timing-belt: '#replace-the-timing-belt'
+          navigation: ''
+        zh:
+          panda-belt: ''
+          _1: '#修订历史'
+          _2: '#产品简介'
+          _3: '#产品简介'
+          _4: '#产品简介'
+          xy: '#更换同步带'
+          _5: '#更换同步带'
+          z: '#更换同步带'
+          _6: ''
+    Panda_Bifrost.md:
+      title: Panda Bifrost
+      path: panda-series/module/panda-bifrost/
+      anchors:
+        en:
+          panda-bifrost: ''
+          revision-log: '#revision-history'
+          introduction: '#overview'
+          key-features: '#overview'
+          technical-specifications: '#specifications'
+          interface-diagram: '#dimensions-and-ports'
+          assembly-guide: '#assemble-the-enclosure'
+          initial-connection: '#connect-to-wi-fi'
+          connecting-to-the-device: '#connect-to-wi-fi'
+          binding-the-printer: '#bind-the-printer-and-accessories'
+          binding-other-panda-devices: '#bind-the-printer-and-accessories'
+          step-1-bind-a-printer-to-this-device: '#bind-the-printer-and-accessories'
+          step-2-for-other-panda-devices: '#bind-the-printer-and-accessories'
+          usage-limitations: '#bind-the-printer-and-accessories'
+          when-connected-to-panda-touch: '#bind-the-printer-and-accessories'
+          maximum-number-of-clients: '#overview'
+          firmware: '#firmware-downloads'
+          firmware-history: '#firmware-downloads'
+          '01000000': '#firmware-downloads'
+          feature-requests: '#firmware-downloads'
+          technical-support: ''
+          navigation: ''
+        zh:
+          panda-bifrost: ''
+          _1: '#修订历史'
+          _2: '#产品简介'
+          _3: '#产品简介'
+          _4: '#技术规格'
+          _5: '#尺寸与接口'
+          _6: '#组装外壳'
+          _7: '#连接-wi-fi'
+          _8: '#连接-wi-fi'
+          _9: '#绑定打印机和外设'
+          panda: '#绑定打印机和外设'
+          '1': '#绑定打印机和外设'
+          2-panda: '#绑定打印机和外设'
+          _10: '#绑定打印机和外设'
+          pandatouoch: '#绑定打印机和外设'
+          _11: '#产品简介'
+          _12: '#固件下载'
+          _13: '#固件下载'
+          '01000000': '#固件下载'
+          _14: '#固件下载'
+          _15: ''
+          _16: ''
+    Panda_Diaper_PX.md:
+      title: Panda Diaper PX
+      path: panda-series/module/panda-diaper-px/
+      anchors:
+        en:
+          panda-diaper-px: ''
+          revision-history: '#revision-history'
+          product-introduction: '#overview'
+          features: '#overview'
+          product-parameters: '#specifications'
+          panda-diaper-px-user-guide: '#installation'
+          related-navigation: ''
+        zh:
+          panda-diaper-px: ''
+          _1: '#修订历史'
+          _2: '#产品简介'
+          _3: '#产品简介'
+          _4: '#技术规格'
+          panda-diaper-px_1: '#安装指南'
+          _5: ''
+    Panda-Purge-Shield.md:
+      title: Panda Purge Shield
+      path: panda-series/module/panda-purge-shield/
+      anchors:
+        en:
+          panda-purge-shield: ''
+          introduction: '#overview'
+          key-features: '#overview'
+          specifications: '#specifications'
+          installation-guide: '#installation'
+        zh:
+          panda-purge-shield: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#技术规格'
+          _4: '#安装指南'
+    Panda-Under-Armor-H2D.md:
+      title: Panda Under Armor H2D
+      path: panda-series/module/panda-under-armor-h2d/
+      anchors:
+        en:
+          panda-under-armor-h2d: ''
+          product-overview: '#overview'
+          product-features: '#overview'
+          product-specifications: '#specifications'
+          installation-guide: '#installation'
+          how-to-lower-the-shock-absorbing-foot-pads-for-stable-placement: '#adjust-the-vibration-damping-feet'
+          technical-support: ''
+        zh:
+          panda-under-armor-h2d: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#技术规格'
+          _4: '#安装指南'
+          _5: '#调节减震脚垫'
+    Panda-Under-Armor-PX.md:
+      title: Panda Under Armor PX
+      path: panda-series/module/panda-under-armor-px/
+      anchors:
+        en:
+          panda-under-armor-px: ''
+          introduction: '#overview'
+          feature-highlights: '#overview'
+          specifications: '#specifications'
+          installation-guide: '#install-the-standoffs'
+          preparation: '#install-the-standoffs'
+          installation-steps: '#install-the-standoffs'
+          product-purchase-link: ''
+        zh:
+          panda-under-armor-px: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#技术规格'
+          _4: '#安装螺柱'
+          _5: '#安装螺柱'
+          _6: '#安装螺柱'
+          _7: ''
   # https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-analytics/#site-search-tracking
   generator: false
   analytics:
