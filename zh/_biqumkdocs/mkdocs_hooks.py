@@ -108,13 +108,17 @@ def generate_pages(files, config):
             if target in targets:
                 raise PluginError(f"Duplicate NEO target, use aliases instead: {target}")
             targets.add(target)
-            _check_targets(lang, target, anchors)
             if not prefix:
                 links[source] = {title: target}
                 aliases.update(old_names)
             for name in [source, *old_names]:
+                # A merged guide can have different section IDs at each old URL.
+                sections = anchors
+                if isinstance(old_names, dict) and name in old_names:
+                    sections = old_names[name].get(lang, {})
+                _check_targets(lang, target, sections)
                 _add_redirect(
-                    files, config, prefix + name, lang, title, target, anchors,
+                    files, config, prefix + name, lang, title, target, sections,
                     hidden=bool(prefix) or name != source
                 )
 
