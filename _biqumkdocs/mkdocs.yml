@@ -3659,6 +3659,243 @@ extra:
           _5: '#安装螺柱'
           _6: '#安装螺柱'
           _7: ''
+    Panda-AMS-Holder.md:
+      title: Panda Perch
+      path: panda-series/module/panda-perch/
+      anchors:
+        en:
+          panda-perch: ''
+          panda-perch-installation-guide: '#assemble-the-frame'
+          step-1-assemble-the-side-plates: '#assemble-the-frame'
+          step-2-attach-the-u-shaped-frame: '#assemble-the-frame'
+          step-3-install-the-top-plate: '#assemble-the-frame'
+          step-4-mount-the-ams-support-bars: '#install-the-ams-support-bars'
+          for-one-ams-or-ams-2-pro-unit-install-two-support-bars-only: '#install-the-ams-support-bars'
+          for-two-ams-or-ams-2-pro-units-install-all-four-support-bars: '#install-the-ams-support-bars'
+        zh:
+          panda-perch: ''
+          panda-perch_1: '#组装框架'
+          bhcs-m3x4: '#组装框架'
+          fhcs-m3x4: '#组装框架'
+          bhcs-m3x4_1: '#组装框架'
+          bhcs-m3x4amsfhcs-m3x14: '#安装-ams-支撑条'
+          amsams-2-pro: '#安装-ams-支撑条'
+          amsams-2-pro_1: '#安装-ams-支撑条'
+    Panda_Perch_H2D.md:
+      title: Panda Perch H2
+      path: panda-series/module/panda-perch-h2/
+      anchors:
+        en:
+          panda-perch-h2: ''
+          revision-log: ''
+          introduction: '#overview'
+          key-features: '#overview'
+          specifications: '#specifications'
+          panda-perch-h2-assembly-guide: '#assemble-the-frame'
+          video-tutorial: '#installation-video'
+          ams-ht-storage-rack-assembly-guide: '#assemble-the-optional-ams-ht-baskets'
+          installing-the-panda-perch-h2-on-the-printer: '#mount-the-rack-on-the-printer'
+          rgb-light-strip-installation-guide: '#install-the-optional-rgb-strip'
+          important-notice: '#important-notice'
+          navigation: ''
+        zh:
+          panda-perch-h2: ''
+          _1: ''
+          _2: '#产品简介'
+          _3: '#产品简介'
+          _4: '#产品参数'
+          panda-perch-h2_1: '#组装主体'
+          _5: '#安装视频'
+          panda-perch-ht: '#组装-ams-ht-吊篮可选'
+          _6: '#安装到打印机'
+          rgb: '#安装-rgb-灯条可选'
+          _7: '#重要声明'
+          _8: ''
+    Panda_Den.md:
+      title: Panda Den
+      path: panda-series/module/panda-den/
+      anchors:
+        en:
+          panda-den: ''
+          revision-history: ''
+          product-overview: '#overview'
+          product-features: '#overview'
+          product-specifications: '#specifications'
+          panda-den-bambu-lab-a1-series-installation-guide: '#install-the-base'
+          panda-den-bambu-lab-px-series-installation-guide: '#install-the-base'
+          panda-den-rgb-light-strip-installation-guide: '#install-the-optional-rgb-strip'
+          panda-den-waste-section-user-guide: '#empty-the-waste-drawer'
+          related-navigation: ''
+        zh:
+          panda-den: ''
+          _1: ''
+          _2: '#产品简介'
+          _3: '#产品简介'
+          _4: '#产品参数'
+          panda-den-bambu-lab-a1: '#安装底座'
+          panda-den-bambu-lab-px: '#安装底座'
+          panda-den-rgb: '#安装-rgb-灯条可选'
+          panda-den_1: '#清理废料'
+          _5: ''
+    Panda_Stack.md:
+      title: Panda Stack
+      path: panda-series/module/panda-stack/
+      anchors:
+        en:
+          panda-stack: ''
+          revision-log: ''
+          introduction: '#overview'
+          key-features: '#overview'
+          specifications: '#specifications'
+          installation-guide: '#assemble-the-rack'
+          rgb-strip-installation-guide: '#install-the-optional-rgb-strip'
+          important-notice: '#important-notice'
+          navigation: ''
+        zh:
+          panda-stack: ''
+          _1: ''
+          _2: '#产品简介'
+          _3: '#产品简介'
+          _4: '#产品参数'
+          _5: '#组装收纳架'
+          rgb: '#安装-rgb-灯条可选'
+          _6: '#重要声明'
+          _7: ''
+    Panda_Station.md:
+      title: Panda Station
+      path: panda-series/module/panda-station/
+      anchors:
+        en:
+          panda-station: ''
+          revision-history: ''
+          product-overview: '#overview'
+          features: '#overview'
+          specifications: '#specifications'
+          panda-station-installation-guide: '#install-the-base'
+          naked-panda-station-installation-guide: '#install-the-base'
+          panda-station-enclosure-kit-installation-guide: '#install-the-optional-enclosure-kit'
+          rgb-ambient-light-installation-guide: '#install-the-optional-rgb-lighting'
+          related-navigation: ''
+        zh:
+          panda-station: ''
+          _1: ''
+          _2: '#产品简介'
+          _3: '#产品简介'
+          _4: '#产品参数'
+          panda-station_1: '#安装底座'
+          naked-panda-station: '#安装底座'
+          panda-station-enclosure-kit: '#安装封箱套件可选'
+          rgb: '#安装-rgb-氛围灯可选'
+          _5: ''
+    Panda_Hue_OTG.md:
+      title: Panda Hue OTG
+      path: panda-series/module/panda-hue-otg/
+      anchors:
+        en:
+          panda-hue-otg: ''
+          revision-log: ''
+          introduction: '#overview'
+          features: '#overview'
+          specifications: '#specifications'
+          installation-guide: '#install-the-handle'
+          cmyk-lithophane-custom-printing-process: '#make-a-custom-lithophane'
+          support: '#technical-support'
+          navigation: ''
+        zh:
+          panda-hue-otg: ''
+          _1: ''
+          _2: '#产品简介'
+          _3: '#产品简介'
+          _4: '#产品参数'
+          _5: '#安装手柄'
+          cmyk: '#制作自定义灯片'
+          _6: '#技术支持'
+          _7: ''
+    Panda_Branch_Plus.md:
+      title: Panda Branch Plus
+      path: panda-series/module/panda-branch-plus/
+      anchors:
+        en:
+          panda-branch-plus: ''
+          revision-log: ''
+          product-overview: '#overview'
+          product-features: '#overview'
+          specifications: '#specifications'
+          interface: '#specifications'
+          installation-instructions: '#installation'
+          installation-steps: '#installation'
+          for-a1-mini-printer: '#installation'
+          for-a1-printer: '#installation'
+          for-p1x1-series-printers: '#installation'
+          first-time-setup: '#first-time-setup'
+          network-configuration: '#connect-to-wi-fi'
+          binding-the-printer: '#bind-the-printer'
+          power-control: '#control-the-outputs'
+          binding-other-panda-devices: '#connect-other-panda-devices-through-the-mqtt-gateway'
+          step-1-bind-a-printer-to-this-device: '#bind-the-printer'
+          step-2-on-another-panda-device: '#connect-other-panda-devices-through-the-mqtt-gateway'
+          usage-limitations: '#limitations'
+          when-connecting-with-pandatouch: '#limitations'
+          maximum-number-of-clients: '#limitations'
+          firmware: '#firmware-downloads'
+          firmware-history: '#firmware-downloads'
+          '01000000': '#firmware-downloads'
+          feature-requests: '#technical-support'
+          technical-support: '#technical-support'
+        zh:
+          panda-branch-plus: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#产品参数'
+          _4: '#产品参数'
+          _5: '#安装'
+          _6: '#安装'
+          a1mini: '#安装'
+          a1: '#安装'
+          p1x1: '#安装'
+          _7: '#首次使用'
+          _8: '#连接-wi-fi'
+          _9: '#绑定打印机'
+          _10: '#控制供电'
+          panda: '#通过-mqtt-网关连接其他-panda-设备'
+          '1': '#绑定打印机'
+          2-panda: '#通过-mqtt-网关连接其他-panda-设备'
+          _11: '#使用限制'
+          pandatouch: '#使用限制'
+          _12: '#使用限制'
+          _13: '#固件下载'
+          _14: '#固件下载'
+          '01000000': '#固件下载'
+          _15: '#技术支持'
+          _16: '#技术支持'
+    Panda_Hub_Plus.md:
+      title: Panda Hub Plus
+      path: panda-series/module/panda-hub-plus/
+      anchors:
+        en:
+          panda-hub-plus: ''
+          revision-log: ''
+          product-overview: '#overview'
+          features: '#overview'
+          specifications: '#specifications'
+          interface-diagram: '#ports-and-power'
+          installation-instructions: '#installation'
+          for-a1-mini-printer: '#installation'
+          for-a1-printer: '#installation'
+          for-x1-printer: '#installation'
+          for-p1-printer: '#installation'
+          technical-support: ''
+        zh:
+          panda-hub-plus: ''
+          _1: '#产品简介'
+          _2: '#产品简介'
+          _3: '#产品参数'
+          _4: '#接口与供电'
+          _5: '#安装'
+          a1mini: '#安装'
+          a1: '#安装'
+          x1: '#安装'
+          p1: '#安装'
   # https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-analytics/#site-search-tracking
   generator: false
   analytics:
