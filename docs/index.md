@@ -6,12 +6,10 @@ title: Welcome
 
 ## Here’s BIGTREETECH! For Makers, by makers!
 
-!!! tip "NEO Wiki Migration Announcement"
-    The BTT Wiki is gradually migrating to **[neo.bttwiki.com](https://neo.bttwiki.com/en/)**.
+!!! tip "Product documentation has moved"
+    Search for your model on [BIGTREETECH Wiki NEO](https://neo.bttwiki.com/en/) or select a product from this site's menu.
 
-    Documentation for **new products** will be published exclusively on `neo.bttwiki.com`, while documentation for **existing products** will remain on the current Wiki and be migrated gradually over time.
-
-    During the transition, both Wikis will remain available to ensure uninterrupted access to all documentation.
+    Existing links to product guides open the corresponding pages on the new site automatically.
 
 <p>We appreciate all of your support to BIGTREETECH! To offer an excellent experience<br> of creation to every makers,We’re devoted to design and produce high-quality <br>and durable accessories!</p>
 
