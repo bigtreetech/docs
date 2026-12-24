@@ -5233,6 +5233,26 @@ extra:
           gradually-lower-the-fan-speed-to-determine-the-lowest-input-speed-that-reliably-drives-the-fan-without-stalls: 'eco-turbo-kit-firmware/#按固件设置调速'
           set-off_below-to-the-duty-cycle-corresponding-to-this-value-for-example-12-012-or-slightly-higher: 'eco-turbo-kit-firmware/#按固件设置调速'
           product-purchase-link: ''
+    PandaEdge.md:
+      title: Panda Edge
+      path: panda-series/module/panda-edge/
+      anchors:
+        en:
+          pandaedge: ''
+        zh:
+          pandaedge: ''
+    Panda Fur.md:
+      title: Panda Fur
+      path: panda-series/module/panda-fur/
+      anchors:
+        en:
+          panda-fur: ''
+          wrap-cutting-tool: '#print-the-cutting-tools'
+          installation-tutorial: '#apply-the-wrap'
+        zh:
+          panda-fur: ''
+          _1: '#打印裁切工具'
+          _2: '#安装贴膜'
     Software Installation.md:
       title:
         en: CM4 / CM5 System Installation
