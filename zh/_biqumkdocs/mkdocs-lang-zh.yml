@@ -134,6 +134,9 @@ extra_javascript:
 
 # Site usage statistics
 extra:
+  neo_announcements:
+    en: Product documentation has moved to BIGTREETECH Wiki NEO.
+    zh: 产品文档已迁移至 BIGTREETECH Wiki NEO。
   # Fallback link text for visitors who stay on a redirect page.
   neo_redirect_labels:
     en: View this guide on BIGTREETECH Wiki NEO

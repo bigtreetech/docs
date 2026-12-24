@@ -60,18 +60,11 @@
         border: 1.8px solid #a5b8ff;
     "
 >
-    The Bigtreetech Wiki is gradually migrating to
-    <strong
-        ><a
-            href="https://neo.bttwiki.com/{{ config.theme.language }}/"
-            style="color: #ffffff; text-decoration: underline"
-            >neo.bttwiki.com</a
-        ></strong
-    >. 
-    <br>
-    Documentation for <strong>new products</strong> will be published
-    exclusively there, while <strong>existing products</strong> will remain here
-    and migrate gradually. Both Wikis will stay available during the transition.
+    {% set notices = config.extra.neo_announcements %}
+    {% set lang = config.theme.language if config.theme.language in notices else "en" %}
+    <a href="https://neo.bttwiki.com/{{ lang }}/" style="color: #ffffff; text-decoration: underline">
+        {{ notices[lang] | e }}
+    </a>
 </div>
 {% endblock %}
 
