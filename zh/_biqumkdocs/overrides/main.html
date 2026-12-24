@@ -37,7 +37,10 @@
           return;
         }
         {% endif %}
-        window.location.replace(target + window.location.search + window.location.hash);
+        const fallback = new URL(target);
+        fallback.search = window.location.search;
+        if (window.location.hash) fallback.hash = window.location.hash;
+        window.location.replace(fallback.href);
       })();
     </script>
   {% endif %}

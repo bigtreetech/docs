@@ -16,7 +16,7 @@
     
     
       
-        <title>为多台3D打印机安装和配置Klipper - BIGTREETECH WIKI</title>
+        <title>用 Klipper 控制多台打印机 ↗ - BIGTREETECH WIKI</title>
       
     
     
@@ -106,6 +106,9 @@
     
   
   
+    <link rel="canonical" href="https://neo.bttwiki.com/zh/docs/board-docs/iot-series/klipper-multiple-printers/">
+    <noscript><meta http-equiv="refresh" content="0; url=https://neo.bttwiki.com/zh/docs/board-docs/iot-series/klipper-multiple-printers/"></noscript>
+  
 
   </head>
   
@@ -126,7 +129,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#3dklipper" class="md-skip">
+        <a href="#klipper" class="md-skip">
           Skip to content
         </a>
       
@@ -200,7 +203,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              为多台3D打印机安装和配置Klipper
+              用 Klipper 控制多台打印机 ↗
             
           </span>
         </div>
@@ -2515,12 +2518,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Tutorials.html" class="md-nav__link">
+      <a href="https://neo.bttwiki.com/en/docs/board-docs/octopus-series/octopus/octopus-hardware/#standalone-driver-microstepping-table" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Subdivision Table
+    Stepper Driver Microstepping Table ↗
     
   </span>
   
@@ -2992,12 +2995,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Multiple%203D%20Printers.html" class="md-nav__link">
+      <a href="https://neo.bttwiki.com/en/docs/board-docs/iot-series/klipper-multiple-printers/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Installing and Configuring Klipper for Multiple 3D Printers
+    Multiple Printers with Klipper ↗
     
   </span>
   
@@ -3015,12 +3018,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Software%20Configuration.html" class="md-nav__link">
+      <a href="https://neo.bttwiki.com/en/docs/board-docs/manta-series/manta-m4p/manta-m4p-firmware/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Software Configuration
+    Manta M4P Software Configuration ↗
     
   </span>
   
@@ -3038,12 +3041,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Software%20Installation.html" class="md-nav__link">
+      <a href="https://neo.bttwiki.com/en/docs/board-docs/manta-series/manta-core-image-rpi/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Software Installation
+    CM4 / CM5 System Installation ↗
     
   </span>
   
@@ -3084,12 +3087,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../libinput_calibration.html" class="md-nav__link">
+      <a href="https://neo.bttwiki.com/en/docs/accessories-docs/display/TFT35-SPI/#calibrate-touch-input-on-x11" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    libinput_calibration
+    TFT35 SPI Touch Calibration ↗
     
   </span>
   
@@ -3107,12 +3110,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../pi_custom_logo.html" class="md-nav__link">
+      <a href="https://neo.bttwiki.com/en/docs/board-docs/iot-series/custom-boot-logo/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Config Bigtreetech Pi Startup Logo
+    Custom Boot Logo ↗
     
   </span>
   
@@ -6247,64 +6250,45 @@
                 
   
   
+    <script>
+      (() => {
+        const target = "https://neo.bttwiki.com/zh/docs/board-docs/iot-series/klipper-multiple-printers/";
+        
+        const anchors = {"3dklipper": ""};
+        let key = window.location.hash.slice(1);
+        try {
+          key = decodeURIComponent(key);
+        } catch {
+          // Preserve malformed historical fragments verbatim.
+        }
+        if (Object.prototype.hasOwnProperty.call(anchors, key)) {
+          const section = new URL(anchors[key], target);
+          if (section.search) {
+            // An explicit hardware choice in a legacy section takes precedence.
+            const params = new URLSearchParams(window.location.search);
+            for (const [name, value] of section.searchParams) params.set(name, value);
+            section.search = params.toString();
+          } else {
+            section.search = window.location.search;
+          }
+          window.location.replace(section.href);
+          return;
+        }
+        
+        const fallback = new URL(target);
+        fallback.search = window.location.search;
+        if (window.location.hash) fallback.hash = window.location.hash;
+        window.location.replace(fallback.href);
+      })();
+    </script>
+  
   
                   
 
 
-  
-    <a href="https://github.com/bigtreetech/docs/blob/master/docs/locales/zh_Hans/Multiple 3D Printers.md" title="Edit this page" class="md-content__button md-icon">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
-    </a>
-  
-  
-    
-      
-    
-    <a href="https://github.com/bigtreetech/docs/raw/master/docs/locales/zh_Hans/Multiple 3D Printers.md" title="View source of this page" class="md-content__button md-icon">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 18c.56 0 1 .44 1 1s-.44 1-1 1-1-.44-1-1 .44-1 1-1m0-3c-2.73 0-5.06 1.66-6 4 .94 2.34 3.27 4 6 4s5.06-1.66 6-4c-.94-2.34-3.27-4-6-4m0 6.5a2.5 2.5 0 0 1-2.5-2.5 2.5 2.5 0 0 1 2.5-2.5 2.5 2.5 0 0 1 2.5 2.5 2.5 2.5 0 0 1-2.5 2.5M9.27 20H6V4h7v5h5v4.07c.7.08 1.36.25 2 .49V8l-6-6H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h4.5a8.2 8.2 0 0 1-1.23-2"/></svg>
-    </a>
-  
 
-
-<h1 id="3dklipper">为多台3D打印机安装和配置Klipper<a class="headerlink" href="#3dklipper" title="Permanent link">&para;</a></h1>
-<p>1.首先安装纯净版本的Klipper系统映像;</p>
-<p>2.使用CB1运行此系统卡，然后使用自定义的Kiauh脚本安装Klipper，</p>
-<p>发送命令:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>git clone https://github.com/th33xitus/kiauh.git
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>./kiauh/kiauh.sh
-</code></pre></div>
-<p>等一下，您很快就能进入主菜单:</p>
-<p><img src=/img/Multiple_3D_Printers/klipper1.webp width="600" /></p>
-<p>3.进入主菜单，发送1（安装）命令; </p>
-<p>再次发送1，选择安装Klipper;</p>
-<p>再次发送1，选择Klipper版本，然后提示要安装的号码。如果使用3个单位，请输入3，按enter键，发送y，然后分别命名这三台机器。命名完成后，按Enter键，将进入Klipper安装阶段.</p>
-<p>等待安装完成，如下图所示:</p>
-<p><img src=/img/Multiple_3D_Printers/klipper2.webp width="600" /></p>
-<p>4.完成步骤3后，它将返回到安装菜单，然后发送命令2安装Moonraker，数字也是3，默认情况下它将与步骤3中的数字一致，只需单击Enter，然后发送指令y确认，等待安装完成;</p>
-<p>安装完成是这样的，最好记住红色框中的地址。这将是Moonraker添加打印机的地址，通常为7125 7126 7127</p>
-<p><img src=/img/Multiple_3D_Printers/klipper3.webp width="600" /></p>
-<p>5.完成步骤4后，发送命令3/4以安装您喜欢的接口插件。</p>
-<p>在中间，将弹出确认命令。只需发送y并等待安装完成；</p>
-<p><img src=/img/Multiple_3D_Printers/klipper4.webp width="600" /></p>
-<p>6.完成步骤5后，发送命令5安装KlipperScreen，等待安装完成；</p>
-<p><img src=/img/Multiple_3D_Printers/klipper5.webp width="600" /></p>
-<p>7.一切正常后，发送命令B返回主菜单。主菜单中的上述选项将显示“Installed”（已安装）文本，表示安装成功；</p>
-<p><img src=/img/Multiple_3D_Printers/klipper6.webp width="600" /></p>
-<p>9.完成以上步骤后，在网页上添加打印机：</p>
-<p><img src=/img/Multiple_3D_Printers/klipper7.webp width="600" /></p>
-<p>输入CB1的IP和机器的端口号（步骤4），然后单击添加打印机1:</p>
-<p><img src=/img/Multiple_3D_Printers/klipper8.webp width="600" /></p>
-<p>打印机2和3具有相同的设置，您需要将端口号更改为7126和7127，如图所示:</p>
-<p><img src=/img/Multiple_3D_Printers/klipper9.webp width="600" /></p>
-<p>9.为三台机器中的每台添加相应的配置文件。例如，在Printer 1中，单击蓝色命令行（SWITCH TO Printer），然后在MACHINE选项中添加相应的Printer.cfg文件（如果没有mainsail.cfg文件，建议也上传一个。该文件中的[virtual_sdcard]路径可能不同，您可以根据网页右上角的通知铃声进行调整。），然后单击“固件重启”，如图所示:</p>
-<p><img src=/img/Multiple_3D_Printers/klipper10.webp width="600" /></p>
-<p>这样，打印机1就设置好了，您可以使用控制界面控制打印机1。</p>
-<p><img src=/img/Multiple_3D_Printers/klipper11.webp width="600" /></p>
-<p><img src=/img/Multiple_3D_Printers/klipper12.webp width="600" /></p>
-<p>类似地，打印机2和3也以这种方式设置和切换。</p>
+<h1 id="klipper">用 Klipper 控制多台打印机 ↗<a class="headerlink" href="#klipper" title="Permanent link">&para;</a></h1>
+<p><a href="https://neo.bttwiki.com/zh/docs/board-docs/iot-series/klipper-multiple-printers/">在 BIGTREETECH Wiki NEO 中查看文档</a></p>
 
 
 

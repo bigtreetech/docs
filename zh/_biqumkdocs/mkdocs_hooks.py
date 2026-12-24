@@ -98,13 +98,18 @@ def generate_pages(files, config):
     aliases = set()
     targets = set()
     for source, product in config.extra["neo_redirects"].items():
-        title = product["title"] + " ↗"
         old_names = product.get("aliases", [])
         for lang, prefix in variants:
             if "languages" in product and lang not in product["languages"]:
                 continue
+            title = product["title"]
+            if isinstance(title, dict):
+                title = title.get(lang, title["en"])
+            title += " ↗"
             target = f"https://neo.bttwiki.com/{lang}/docs/{product['path']}"
             anchors = product.get("anchors", {}).get(lang, {})
+            # The empty fragment selects the tutorial section for direct links and navigation.
+            target = urljoin(target, anchors.get("", ""))
             if target in targets:
                 raise PluginError(f"Duplicate NEO target, use aliases instead: {target}")
             targets.add(target)

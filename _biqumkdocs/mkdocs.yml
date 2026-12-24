@@ -149,6 +149,8 @@ extra:
   #     zh:
   #       _3: '#安装指南'
   #       _4: 'firmware/#固件下载'
+  # Tutorial titles can use a language map with an English fallback.
+  # An empty anchor key selects the default section for that language.
   neo_redirects:
     PAD5_V2.md:
       title: PAD5 V2
@@ -5231,6 +5233,129 @@ extra:
           gradually-lower-the-fan-speed-to-determine-the-lowest-input-speed-that-reliably-drives-the-fan-without-stalls: 'eco-turbo-kit-firmware/#按固件设置调速'
           set-off_below-to-the-duty-cycle-corresponding-to-this-value-for-example-12-012-or-slightly-higher: 'eco-turbo-kit-firmware/#按固件设置调速'
           product-purchase-link: ''
+    Software Installation.md:
+      title:
+        en: CM4 / CM5 System Installation
+        zh: CM4 / CM5 系统安装
+      path: board-docs/manta-series/manta-core-image-rpi/
+      anchors:
+        en:
+          software-installation: ''
+          raspberry-pi-cm4-setup-steps: ''
+          download-os-image: '#before-you-start'
+          write-os: '#write-the-operating-system'
+          cm4-lite-version-micro-sd-card: '#lite-module-microsd'
+          cm4-emmc-version: '#emmc-module'
+          bigtreetech-cb1-setup-steps: '../../iot-series/iot-cb1/iot-cb1-firmware/#flash-system'
+          download-os-image_1: '../../iot-series/iot-cb1/iot-cb1-firmware/#download-system-image'
+          download-and-install-raspberry-pi-imager: '../../iot-series/iot-cb1/iot-cb1-firmware/#write-system'
+          write-os-image: '../../iot-series/iot-cb1/iot-cb1-firmware/#write-system'
+        zh:
+          _1: ''
+          raspberry-pi-cm4: ''
+          _2: '#准备工作'
+          _3: '#写入系统'
+          cm4-litemicro-sd: '#lite-版microsd-卡'
+          cm4-emmc: '#emmc-版'
+          bigtreetech-cb1: '../../iot-series/iot-cb1/iot-cb1-firmware/#烧录系统'
+          _4: '../../iot-series/iot-cb1/iot-cb1-firmware/#下载系统镜像'
+          raspberry-pi-imager: '../../iot-series/iot-cb1/iot-cb1-firmware/#写入系统'
+          _5: '../../iot-series/iot-cb1/iot-cb1-firmware/#写入系统'
+    Software Configuration.md:
+      title:
+        en: Manta M4P Software Configuration
+        zh: Manta M4P 软件配置
+      path: board-docs/manta-series/manta-m4p/manta-m4p-firmware/
+      anchors:
+        en:
+          software-configuration: ''
+          system-settings-cm4: '../../manta-core-image-rpi/#cm4-peripheral-setup'
+          usb-20-hub-ports: '../../manta-core-image-rpi/#usb-20-hub'
+          dsi1-display-interface: '../../manta-core-image-rpi/#dsi1-display'
+          csi1-camera: '../../manta-core-image-rpi/#csi1-camera'
+          wifi-setting: '../../../iot-series/iot-cb1/iot-cb1-firmware/#setting-up-wi-fi'
+          configure-the-motherboard: ''
+          ssh-connect-to-device: '../../manta-core-image-rpi/#connect-over-ssh'
+          compile-firmware: '../../manta-m4p-firmware-g0b1/#build-klipper-firmware'
+          firmware-update: '../../manta-m4p-firmware-g0b1/'
+          update-using-sd-card: '../../manta-m4p-firmware-g0b1/#update-via-microsd'
+          update-using-dfu: '../../manta-m4p-firmware-g0b1/#update-over-usb-dfu'
+          configure-klipper: '#klipper-configuration-examples'
+        zh:
+          _1: ''
+          cm4: '../../manta-core-image-rpi/#cm4-外设配置'
+          usb-20: '../../manta-core-image-rpi/#usb-20-hub'
+          dsi1: '../../manta-core-image-rpi/#dsi1-显示屏'
+          csi1: '../../manta-core-image-rpi/#csi1-摄像头'
+          wifi: '../../../iot-series/iot-cb1/iot-cb1-firmware/#设置-wifi'
+          _2: ''
+          ssh: '../../manta-core-image-rpi/#通过-ssh-登录'
+          _3: '../../manta-m4p-firmware-g0b1/#编译-klipper-固件'
+          _4: '../../manta-m4p-firmware-g0b1/'
+          sd: '../../manta-m4p-firmware-g0b1/#通过-microsd-卡更新'
+          dfu: '../../manta-m4p-firmware-g0b1/#通过-usb-更新dfu'
+          klipper: '#klipper-配置参考'
+    Multiple 3D Printers.md:
+      title:
+        en: Multiple Printers with Klipper
+        zh: 用 Klipper 控制多台打印机
+      path: board-docs/iot-series/klipper-multiple-printers/
+      anchors:
+        en:
+          installing-and-configuring-klipper-for-multiple-3d-printers: ''
+        zh:
+          3dklipper: ''
+    pi_custom_logo.md:
+      title:
+        en: Custom Boot Logo
+        zh: 自定义开机图案
+      path: board-docs/iot-series/custom-boot-logo/
+      anchors:
+        en:
+          config-bigtreetech-pi-startup-logo: ''
+          bigtreetech-pi1cb1-os-before-v300: '#replace-bootsplasharmbian-on-older-systems'
+          bigtreetech-pi1cb1-os-v300-and-after-v300-and-all-os-of-pi2cb2: '#replace-the-plymouth-theme-images'
+        zh:
+          pi-logo: ''
+          bigtreetech-pi1cb1-v300: '#替换旧版-bootsplasharmbian'
+          bigtreetech-pi1cb1-os-v300-pi2cb2: '#更换-plymouth-主题图片'
+    libinput_calibration.md:
+      title:
+        en: TFT35 SPI Touch Calibration
+        zh: TFT35 SPI 触摸校准
+      path: accessories-docs/display/TFT35-SPI/
+      anchors:
+        en:
+          '': '#calibrate-touch-input-on-x11'
+          libinput_calibration: '#calibrate-touch-input-on-x11'
+          xinput_calibrator: '#record-touch-coordinates'
+          install-xinput_calibrator: '#record-touch-coordinates'
+          find-id-of-touchscreen: '#record-touch-coordinates'
+          start-calibration: '#record-touch-coordinates'
+          convert-to-libinput: '#calculate-and-test-the-calibration-matrix'
+          conversion-script: '#calculate-and-test-the-calibration-matrix'
+          faq: '#rotate-the-display'
+        zh:
+          '': '#校准触摸位置x11'
+          libinput_: '#校准触摸位置x11'
+          _1: '#校准触摸位置x11'
+          xinput_: '#读取触点坐标'
+          libinput: '#计算并测试校准矩阵'
+          faq: '#旋转屏幕'
+    Tutorials.md:
+      title:
+        en: Stepper Driver Microstepping Table
+        zh: 步进驱动细分表
+      path: board-docs/octopus-series/octopus/octopus-hardware/
+      anchors:
+        en:
+          '': '#standalone-driver-microstepping-table'
+          subdivision-table: '#standalone-driver-microstepping-table'
+          common-driver-jumper-tables: '#standalone-driver-microstepping-table'
+        zh:
+          '': '#独立驱动细分表'
+          _1: '#独立驱动细分表'
+          _2: '#独立驱动细分表'
   # https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-analytics/#site-search-tracking
   generator: false
   analytics:
