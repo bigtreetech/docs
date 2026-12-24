@@ -145,7 +145,12 @@ def skip_section_indexes(nav, config, files):
 
 def transform(markdown: str, page, config, files):
     """Adapt GitHub links, line breaks and list indentation for MkDocs."""
-    if page.file.src_uri.startswith("locales/"):
+    # Keep historical URLs available without indexing the navigation glossary or title-only pages.
+    if (
+        page.file.src_uri.startswith("locales/")
+        or page.file.src_uri == "Navigation.md"
+        or re.fullmatch(r"# [^\r\n]+", markdown.strip())
+    ):
         page.meta.setdefault("search", {})["exclude"] = True
 
     in_code_block = 0
