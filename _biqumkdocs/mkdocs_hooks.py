@@ -12,7 +12,7 @@ from mkdocs.structure.files import File, InclusionLevel
 logger = logging.getLogger('mkdocs.mkdocs_hooks.transform')
 
 
-SECTION_INDEXES = {"bigtreetech/index.md": "BIGTREETECH", "biqu/index.md": "BIQU"}
+SECTION_INDEXES = ("bigtreetech/index.md", "biqu/index.md", "page_move.md")
 
 
 def _product_nav(items, links, aliases):
@@ -85,7 +85,14 @@ def _add_redirect(files, config, source, lang, title, target, anchors, hidden):
 
 def generate_pages(files, config):
     language = config.theme["language"]
-    for source, title in SECTION_INDEXES.items():
+    # Use the localized navigation title for each generated section index.
+    for section in config.nav:
+        if not isinstance(section, dict):
+            continue
+        title, children = next(iter(section.items()))
+        if not isinstance(children, list) or not children or children[0] not in SECTION_INDEXES:
+            continue
+        source = children[0]
         content = f"---\ntitle: {title}\ntemplate: section.html\nsearch:\n  exclude: true\n---\n"
         files.append(File.generated(config, source, content=content))
 

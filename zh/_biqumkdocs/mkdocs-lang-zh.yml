@@ -5560,10 +5560,10 @@ nav:
     - 冷却液:
       - Universal Turbo Kit.md 
       - Eco Turbo Kit.md 
-  - Product in wiki NEO:
+  - 其他产品:
     - page_move.md
-    - Build Plate: https://neo.bttwiki.com/zh/docs/category/build-plate/
-    - Board and 物联网:
+    - 打印板: https://neo.bttwiki.com/zh/docs/category/build-plate/
+    - 主板与物联网:
       - K HUB: https://neo.bttwiki.com/zh/docs/board-docs/iot-series/iot-khub-v1/
     - Panda 系列:
       - Panda Den Air: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-den-air/
@@ -5572,10 +5572,10 @@ nav:
       - Panda Status P2: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-status-p2/
       - Panda Tap: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-tap/
       - Panda Treat: https://neo.bttwiki.com/zh/docs/panda-series/module/panda-treat/
-    - Pop Series:
+    - Pop 系列:
       - PopCap: https://neo.bttwiki.com/zh/docs/pop-series/pop-cap/
       - PopStatus: https://neo.bttwiki.com/zh/docs/pop-series/popstatus/
-    - Filament:
+    - 耗材:
       - 耗材管理: https://neo.bttwiki.com/zh/docs/filament-docs/filament-management/
       - 耗材烘干: https://neo.bttwiki.com/zh/docs/filament-docs/filament-drying/
   

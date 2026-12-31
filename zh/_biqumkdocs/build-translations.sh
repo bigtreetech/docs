@@ -77,6 +77,11 @@ while IFS="," read dirname langsite langdesc langsearch; do
   Cooling_solution=$(sed -n '67p' ${locale_dir}/Navigation.md) 
   Filament_management=$(sed -n '69p' ${locale_dir}/Navigation.md)
   Filament_drying=$(sed -n '71p' ${locale_dir}/Navigation.md)
+  Other_products=$(sed -n '73p' "${locale_dir}/Navigation.md")
+  Build_plate=$(sed -n '75p' "${locale_dir}/Navigation.md")
+  Boards_and_IoT=$(sed -n '77p' "${locale_dir}/Navigation.md")
+  Pop_series=$(sed -n '79p' "${locale_dir}/Navigation.md")
+  Filament=$(sed -n '81p' "${locale_dir}/Navigation.md")
   
   # Copy markdown files to new_docs_dir
   echo "Copying $dirname to $langsite"
@@ -157,6 +162,11 @@ while IFS="," read dirname langsite langdesc langsearch; do
   sed -i "s%Cooling solution:$%${Cooling_solution}:%" "${new_mkdocs_file}"
   sed -i "s%Filament Management:%${Filament_management}:%" "${new_mkdocs_file}"
   sed -i "s%Filament Drying:%${Filament_drying}:%" "${new_mkdocs_file}"
+  sed -i "s%^  - Other Products:$%  - ${Other_products:-Other Products}:%" "${new_mkdocs_file}"
+  sed -i "s%Build Plate:%${Build_plate:-Build Plate}:%" "${new_mkdocs_file}"
+  sed -i "s%Boards and IoT:$%${Boards_and_IoT:-Boards and IoT}:%" "${new_mkdocs_file}"
+  sed -i "s%Pop Series:$%${Pop_series:-Pop Series}:%" "${new_mkdocs_file}"
+  sed -i "s%Filament:$%${Filament:-Filament}:%" "${new_mkdocs_file}"
 
   # Build site
   echo "building site for ${langsite}"
